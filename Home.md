@@ -4,6 +4,5 @@
   - [Stand-Ups & Stand-Downs documentation](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs-doumentation)
 - [Version control](Link nodig)
   - [Github desktop](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Github-desktop)
-- [Styleguide]()
 - [Code conventions](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Code-conventions)
 - [Code documentation](Code documentation page link)
