@@ -23,9 +23,7 @@ Within this page we write our code convention to make sure that the code is clea
 
 Scopes are defined by using the [Allman brace](https://en.wikipedia.org/wiki/Indentation_style#Allman_style). If a scope only has one line we don't use the brace, but we put the line of code after the scope.
 
-Normal scope with allman brace:
-A
-#### Example:
+#### Example with Allman brace:
 ```cs
 If(true)
 {
@@ -34,9 +32,7 @@ If(true)
 }
 ```
 
-Scope without the allman brace:
-
-#### Example:
+#### Example without Allman brace:
 ```cs
 If(true) DoSomethingElse();
 ```
