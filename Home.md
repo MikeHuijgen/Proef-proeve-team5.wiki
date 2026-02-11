@@ -5,4 +5,4 @@
 - [Version control](Link nodig)
   - [Github desktop](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Github-desktop)
 - [Code conventions](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Code-conventions)
-- [Code documentation](Code documentation page link)
+- [Code documentation](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Code-documentation)
