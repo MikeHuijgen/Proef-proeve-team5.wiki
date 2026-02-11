@@ -5,5 +5,5 @@
 - [Version control]()
   - [Github desktop]()
 - [Styleguide]()
-- [Code conventions]()
+- [Code conventions](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Code-conventions)
 - [Code documentation](Code documentation page link)
