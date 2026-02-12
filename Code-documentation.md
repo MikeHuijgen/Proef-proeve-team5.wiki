@@ -15,4 +15,6 @@ When input is detected an event invokes. A different class can subscribe to this
 <details>
   <summary>Statemachine & states</summary>
 
+
+
 </details>
