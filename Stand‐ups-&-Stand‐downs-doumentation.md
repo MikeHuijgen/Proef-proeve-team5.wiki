@@ -40,12 +40,12 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   |  |
-| Jonas   |  |
-| Gerben   |  |
-| Keith   |  |
-| Lin   |  |
-| Nica   |  |
-| Raphael   |  |
-| Joshua   |  |
+| Mike   | Finished the statemachine and merged in develop. Helpt Gerben with the Jump state. Wrote some documentation on github wrote a lot of the WIKI. Also made a Timer that can be used in later development |
+| Jonas   | Not here as he was gone for the day. He was gomne for his driving licenes |
+| Gerben   | Struggled a bit with the IDE as it did not work. Intergrated the movement into the statemachine |
+| Keith   | Changed the UI visuals. Worked on the camera |
+| Lin   | Created the character model. started with rigging only need to do the IK |
+| Nica   | Created two new black hole concepts. Made four astroids models. Created the ice platforms and spikes without the textures |
+| Raphael   | Worked on the black hole shader. Also finished the water shader |
+| Joshua   | Created all blockout models of the spaceship, platforms and the escape pods. Drawed one of the concepts for the planet |
 </details>
