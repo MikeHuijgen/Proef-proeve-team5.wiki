@@ -1,3 +1,6 @@
+# Code documentation 
+Within this page we write all our documentation about all the mechanics we build for this game. 
+
 ## InputHandler
 The `InputHandler.cs` is used to have a central place to handle the users input. The InputHandler works with the new input system Unity provides. This means the InputHandler need to have the player input component on the same gameobject.
 
