@@ -1,1 +1,16 @@
-a
+# General
+## Software
+### engine
+- Unity version 6000.3.7f1
+  - Android supported
+  - Desktop supported
+
+###IDE
+- Visual studio code
+
+### 3D software
+- Blender
+- Zbrush
+
+### Textures
+- 
