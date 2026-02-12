@@ -5,7 +5,7 @@
   - [Sprint planning](link hier)
   - [Sprint review](link hier)
   - [Sprint Retrospectives](link hier)
-- [Version control](Link nodig)
+- [Version control](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Version-control)
   - [Github desktop](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Github-desktop)
 - [Code conventions](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Code-conventions)
 - [Code documentation](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Code-documentation)
