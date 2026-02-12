@@ -1,6 +1,7 @@
 # Code documentation 
 Within this page we write all our documentation about all the mechanics we build for this game. 
 
+## Framework
 <details>
   <summary>InputHandler.cs</summary>
 
