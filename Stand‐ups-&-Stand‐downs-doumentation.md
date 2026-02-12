@@ -1,5 +1,5 @@
 <details>
-  <summary>11/12/2026</summary>
+  <summary>11/02/2026</summary>
 
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
@@ -22,4 +22,30 @@
 | Nica   | Created environment concept art also put it in Discord |
 | Raphael   | Made the concept art for the oxygen and placed it on Discord to let us vote what concept we like. Also worked on the water shader almost finished |
 | Joshua   | Created some concept art for the planets. Also made a model of the spaceship. |
+</details>
+
+<details>
+  <summary>12/02/2026</summary>
+
+| Name       | Stand-up Documentation |
+| ---------- | ---------- |
+| Mike   | Going to work on the statemachine and want to finish it today. Also look at Trello and make some extra documentation on Github |
+| Jonas   | Not here as he was gone for the day. He was gomne for his driving licenes |
+| Gerben   | Going to work on the player movement with a rigidbody |
+| Keith   | Trying to get the camera system working to look around the player |
+| Lin   | Started with the model of the character |
+| Nica   | Making last concepts for the last planet and starting with modeling |
+| Raphael   | Creating the black hole shader also finishing the water shader |
+| Joshua   | Starting with a new planet design and also started with modeling the space ship |
+
+| Name       | Stand-down Documentation |
+| ---------- | ---------- |
+| Mike   |  |
+| Jonas   |  |
+| Gerben   |  |
+| Keith   |  |
+| Lin   |  |
+| Nica   |  |
+| Raphael   |  |
+| Joshua   |  |
 </details>
