@@ -14,3 +14,4 @@ In this project we use the feature and hotfix branch names. When you create a me
 Because the develop is holy you need to make a pull request. When you create a pull request you select the right branch and ask reviewers to review your code, art or anything you changed. If one person reviewed it they can give permission to merge the branch with develop. 
 
 NOTE: always merge develop inside your branch to make sure that, if it breaks the game breaks it's only on your own branch and not on develop. When it's broken fix it first before you merge it.
+
