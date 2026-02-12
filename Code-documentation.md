@@ -11,3 +11,8 @@ The `InputHandler.cs` is used to have a central place to handle the users input.
 
 When input is detected an event invokes. A different class can subscribe to this event. The event gives a `StateIntentData` as an argument. With this data you can see what type of input is deteced. For example the statemachine will use this data to see to which state he need to switch. 
 </details>
+
+<details>
+  <summary>Statemachine & states</summary>
+
+</details>
