@@ -15,3 +15,5 @@ Because the develop is holy you need to make a pull request. When you create a p
 
 NOTE: always merge develop inside your branch first before you merge your branch to develop to make sure that, if the merge breaks the game it's only on your own branch and not on develop. When it's broken fix it first before you merge it.
 
+
+
