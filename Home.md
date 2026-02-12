@@ -1,7 +1,7 @@
 - [Backlog & planning](https://trello.com/b/qtiB9ZBo/proef-proeve-team-5)
 - [Pipeline](Pipeline page link)
 - [Scrum conventions](link nodig)
-  - [Stand-Ups & Stand-Downs documentation](https://github.com/Gerben-Prins/Proef-Proeve-Team-5/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs-doumentation)
+  - [Stand-Ups & Stand-Downs documentation](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs-doumentation)
 - [Version control](Link nodig)
   - [Github desktop](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Github-desktop)
 - [Code conventions](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Code-conventions)
