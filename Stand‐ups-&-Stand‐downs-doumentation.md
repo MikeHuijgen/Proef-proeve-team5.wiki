@@ -66,12 +66,12 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   | Finished the statemachine and merged in develop. Helpt Gerben with the Jump state. Wrote some documentation on github wrote a lot of the WIKI. Also made a Timer that can be used in later development |
-| Jonas   | Not here as he was gone for the day. He was gomne for his driving licenes |
-| Gerben   | Struggled a bit with the IDE as it did not work. Intergrated the movement into the statemachine |
-| Keith   | Changed the UI visuals. Worked on the camera |
-| Lin   |  |
-| Nica   |  |
-| Raphael   |  |
-| Joshua   |  |
+| Mike   | Talked with the devs about the state mavhine. Made some changes to the state machine and wrote some documentation on the wiki  |
+| Jonas   | Worked on the movement. Also with talked about the state machine with the other devs |
+| Gerben   | Talked with the devs about the state machine. Also started with the checkpoint |
+| Keith   | Talked with the devs about the state machine. Researched about the camera movement and testen some stuff |
+| Lin   | Created most of the player animation |
+| Nica   | Imported all assets to git and put them all in the project. For the artist all tasks in the trello board. Made some partical effects and started with the first cutscene |
+| Raphael   | Fine tuned the blackhole with a highlight circle. Almost done with the oxygen/checkpoint model |
+| Joshua   | The shybox is done. Imported everything in Unity. Unwrapped the models he made. |
 </details>
