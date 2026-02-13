@@ -1,1 +1,1 @@
-a
+In this project we work with the Scrum work process. This means we do the following processes, Stand-ups, stand-downs, sprints, sprint reviews, retrospectives and user testing.
