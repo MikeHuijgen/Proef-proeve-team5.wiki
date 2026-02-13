@@ -2,19 +2,12 @@
 Within this page we write all our documentation about all the mechanics we build for this game. 
 
 ## Framework
-<details>
-  <summary>InputHandler.cs</summary>
-
+### Input handler
 The `InputHandler.cs` is used to have a central place to handle the users input. The InputHandler works with the new input system Unity provides. This means the InputHandler need to have the player input component on the same gameobject.
 
 <img width="457" height="791" alt="image" src="https://github.com/user-attachments/assets/11f2762f-4b2a-421d-90c4-a07a5a7fdaa8" />
 
 When input is detected an event invokes. A different class can subscribe to this event. The event gives a `StateIntentData` as an argument. With this data you can see what type of input is deteced. For example the statemachine will use this data to see to which state he need to switch. 
-
-</details>
-
-<details>
-  <summary>State machine & states</summary>
 
 ### State machine & states
 #### General
@@ -40,5 +33,3 @@ The state machine is a component on the player. The state machine purpose is to 
 | OnStateCompleted() | This method will be send as a argument with the enter method on the state. When a state is completed it can call this method and it will switch the current state with the default state. | 
 | PopulateIntentDataToStateDictionary() | Convert the intentDataToStates array into this dictionary to make it easier to later check which intent is linked to which state. |
 | CheckInterruptPromission(BaseState newState) | The method will check if the newState has promission to interrupt the current state. |
-
-</details>
