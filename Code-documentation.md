@@ -10,11 +10,28 @@ The `InputHandler.cs` is used to have a central place to handle the users input.
 <img width="457" height="791" alt="image" src="https://github.com/user-attachments/assets/11f2762f-4b2a-421d-90c4-a07a5a7fdaa8" />
 
 When input is detected an event invokes. A different class can subscribe to this event. The event gives a `StateIntentData` as an argument. With this data you can see what type of input is deteced. For example the statemachine will use this data to see to which state he need to switch. 
+
 </details>
 
 <details>
-  <summary>Statemachine & states</summary>
+  <summary>State machine & states</summary>
 
+wat is de state machine en de states?
+Uitleg over de state machine en de methods in het script?
+Uitleg over de states en alles werkt?
 
+## General
+To separte the player logic we use a design pattern named the [state machine pattern](https://en.wikipedia.org/wiki/Finite-state_machine). We have multiple states not limited to the move state, jump state or stun state. The state machine is the brain and swaps the states. The state machine gets an state intent and use this to get the state he needs to swap to. A state has logic for that state, so for example the move state has logic to move the player around the planets.  
+
+## State machine
+The state machine is a component on the player. The state machine purpose is to handle switching states, making states update and swap to the default state if a state is completed. The state machine listen to an event that is on the input handler. With the `intentData` the state machine looks what state is linked to the given intent. After it gets the state it checks conditions to make sure the state machine can assign the new state to the current state. When everything is correct the state machine let the current state know it needs to exit, then it swaps assigned the new state to the current state and calls the enter method on the now new current state.
+
+| Variable name | Explanation |
+|------ |------|
+| OnNewActiveState ( Event handler ) | The event that is called when state machine switch states. It also gived the state name as an argument. |
+| intentDataToStates ( Array ) | The array where you can link an intent with a state. This array will be converted into a dictionary later in a method. |
+| defaultState ( BaseState) | The default state for when there is no input or if a state is done. | 
+| _currentActiveState ( BaseState) | The active state at the current moment. So when you move the move state is the _currentActiveState. | 
+| _intentDataToStateDictionary ( BaseState) | The dictionary that will save the links between the intents and the states. | 
 
 </details>
