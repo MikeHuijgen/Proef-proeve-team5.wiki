@@ -1,6 +1,6 @@
 - [Backlog & planning](https://trello.com/b/qtiB9ZBo/proef-proeve-team-5)
 - [Pipeline](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Pipeline)
-- [Scrum conventions](link nodig)
+- [Scrum conventions](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Scrum-conventions)
   - [Stand-Ups & Stand-Downs documentation](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs-doumentation)
   - [Sprint planning](link hier)
   - [Sprint review](link hier)
