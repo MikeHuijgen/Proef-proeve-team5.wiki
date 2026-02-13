@@ -40,7 +40,9 @@ The different states are located on the player. Every state is inheritence the b
 ### `BaseState.cs explanation`
 | Variable name | Explanation |
 |------ |------|
-| stateInterruptPromission (List<BaseStates>) |  |
+| stateInterruptPromission (List<BaseStates>) | In this list you can add or remove the states that have promission to interrupt this state. |
+| isGroundedState (Bool) | Says if the state is a grounded state or not. |
+|  | |
 
 
    
