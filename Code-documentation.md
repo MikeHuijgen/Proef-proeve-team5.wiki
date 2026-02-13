@@ -20,10 +20,10 @@ wat is de state machine en de states?
 Uitleg over de state machine en de methods in het script?
 Uitleg over de states en alles werkt?
 
-## General
+### General
 To separte the player logic we use a design pattern named the [state machine pattern](https://en.wikipedia.org/wiki/Finite-state_machine). We have multiple states not limited to the move state, jump state or stun state. The state machine is the brain and swaps the states. The state machine gets an state intent and use this to get the state he needs to swap to. A state has logic for that state, so for example the move state has logic to move the player around the planets.  
 
-## State machine
+### State machine
 The state machine is a component on the player. The state machine purpose is to handle switching states, making states update and swap to the default state if a state is completed. The state machine listen to an event that is on the input handler. With the `intentData` the state machine looks what state is linked to the given intent. After it gets the state it checks conditions to make sure the state machine can assign the new state to the current state. When everything is correct the state machine let the current state know it needs to exit, then it swaps assigned the new state to the current state and calls the enter method on the now new current state.
 
 | Variable name | Explanation |
