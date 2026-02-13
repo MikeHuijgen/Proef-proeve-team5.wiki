@@ -49,3 +49,29 @@
 | Raphael   | Worked on the black hole shader. Also finished the water shader |
 | Joshua   | Created all blockout models of the spaceship, platforms and the escape pods. Drawed one of the concepts for the planet |
 </details>
+
+<details>
+  <summary>13/02/2026</summary>
+
+| Name       | Stand-up Documentation |
+| ---------- | ---------- |
+| Mike   | Going to work on the state machine. Making some documentation of the state mcahine and the input handler and working on the wiki |
+| Jonas   | We dont know wher he is, he did not let us know |
+| Gerben   | Going to think about the state machine and making the movement |
+| Keith   | Going to work on the state machine and going to make the camera movement |
+| Lin   | Finishing the rig and going to work on the animations |
+| Nica   | Going to add the assts she made in the project and going to make tasks on Trello |
+| Raphael   | Going to work on the checkpoint model |
+| Joshua   | Going to work on the skybox. Going to import all the assets he made |
+
+| Name       | Stand-down Documentation |
+| ---------- | ---------- |
+| Mike   | Finished the statemachine and merged in develop. Helpt Gerben with the Jump state. Wrote some documentation on github wrote a lot of the WIKI. Also made a Timer that can be used in later development |
+| Jonas   | Not here as he was gone for the day. He was gomne for his driving licenes |
+| Gerben   | Struggled a bit with the IDE as it did not work. Intergrated the movement into the statemachine |
+| Keith   | Changed the UI visuals. Worked on the camera |
+| Lin   |  |
+| Nica   |  |
+| Raphael   |  |
+| Joshua   |  |
+</details>
