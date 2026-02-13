@@ -40,7 +40,7 @@ The different states are located on the player. Every state is inheritence the b
 ### `BaseState.cs explanation`
 | Variable name | Explanation |
 |------ |------|
-| | |
+| stateInterruptPromission (List<BaseStates>) |  |
 
 
    
