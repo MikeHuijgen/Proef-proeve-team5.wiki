@@ -25,4 +25,17 @@ This is the base class from where all the timers will inherit. It's a abstract c
 
 ### CountDownTimer.cs
 
-This timer is just for countdowns. 
+This timer is used for countdowns. You can give a float as a parameter that will be the timer duration. 
+
+| Method names | Explanation | 
+| ---- | ---- |
+| CountdownTimer(float timeDuration) | This is the constructor. When you create a new instance of the timer you call this. |
+| Tick(float deltaTime) | It overrides the Tick method from the Timer class to use it's own logic. |
+
+### `Duration timer`
+
+This timer is used to count for x duration. You can give just like the countdown timer a parameter to define the timer duration. The only difference is that you don't have to fill in a paramater as it then just counts up without stopping.
+
+| Method names | Explanation | 
+| ---- | ---- |
+
