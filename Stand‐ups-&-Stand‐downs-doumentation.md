@@ -75,3 +75,29 @@
 | Raphael   | Fine tuned the blackhole with a highlight circle. Almost done with the oxygen/checkpoint model |
 | Joshua   | The shybox is done. Imported everything in Unity. Unwrapped the models he made. |
 </details>
+
+<details>
+  <summary>16/02/2026</summary>
+
+| Name       | Stand-up Documentation |
+| ---------- | ---------- |
+| Mike   |  |
+| Jonas   | |
+| Gerben   |  |
+| Keith   |  |
+| Lin   |  |
+| Nica   |  |
+| Raphael   |  |
+| Joshua   |  |
+
+| Name       | Stand-down Documentation |
+| ---------- | ---------- |
+| Mike   |   |
+| Jonas   |  |
+| Gerben   |  |
+| Keith   |  |
+| Lin   |  |
+| Nica   |  |
+| Raphael   |  |
+| Joshua   |  |
+</details>
