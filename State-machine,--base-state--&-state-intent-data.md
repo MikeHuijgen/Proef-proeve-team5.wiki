@@ -51,3 +51,8 @@ The different states are located on the player. Every state is inheritence the b
 
 ### State intent data
    
+The state intent data is a scriptble object that is used to be a key. This way the whole system is writen with the [Open-closed principle](https://en.wikipedia.org/wiki/Open%E2%80%93closed_principle). We have the input handler that reads input and activate an event when input is detected, and we have the state machine that depending on the input activates a state. With the state intent data we have a easy way to handle the conummication between those systems. 
+
+The input handler has an input linked to an intent. For example the move input action is linked to the move intent. The intent is send with the event call as an argument. The state machine listen to this event and gets the intent. In the state machine there is a array that links the intent to a state. Just like how it works with the input handler but the nthe intent is the key. 
+
+ 
