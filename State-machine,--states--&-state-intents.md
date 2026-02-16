@@ -13,7 +13,7 @@ The state machine is a component on the player. The state machine purpose is to 
 ### `StateMachine.cs code explanation`
 | Variable name | Explanation |
 |------ |------|
-| OnNewActiveState ( Event handler ) | The event that is called when state machine switch states. It also gived the state name as an argument. |
+| OnNewActiveState ( Action ) | The event that is called when state machine switch states. It also gived the state name as an argument. |
 | intentDataToStates ( Array ) | The array where you can link an intent with a state. This array will be converted into a dictionary later in a method. |
 | defaultState ( BaseState ) | The default state for when there is no input or if a state is done. | 
 | _currentActiveState ( BaseState ) | The active state at the current moment. So when you move the move state is the _currentActiveState. | 
@@ -42,7 +42,14 @@ The different states are located on the player. Every state is inheritence the b
 |------ |------|
 | stateInterruptPromission (List<BaseStates>) | In this list you can add or remove the states that have promission to interrupt this state. |
 | isGroundedState (Bool) | Says if the state is a grounded state or not. |
-|  | |
+| _onStateCompleted (Action) | This action is is to let the state machine know that the state is complete. When its called the state machine will set the current state to the default state |
+| GetInterruptPromission (List<BaseStates>) | It will return the stateInterruptPromission list. |
+
+| Method name | Explanation |
+|------ |------|
+| StateEnter(Action onStateCompleted) | This method will be called when the state machine starts with this state. The enter will only get called once. |
+| StateUpdate(float deltaTime) | This is the update for the states. In the state machine this method is called in the Update method. |
+| StateExit() | It's the same as the enter method only this is when the state is switched and has to exit. |
 
 
    
