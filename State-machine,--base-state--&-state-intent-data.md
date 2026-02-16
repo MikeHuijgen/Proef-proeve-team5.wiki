@@ -47,5 +47,7 @@ The different states are located on the player. Every state is inheritence the b
 | StateUpdate(float deltaTime) | This is the update for the states. In the state machine this method is called in the Update method. |
 | StateExit() | It's the same as the enter method only this is when the state is switched and has to exit. |
 
+***
 
+### State intent data
    
