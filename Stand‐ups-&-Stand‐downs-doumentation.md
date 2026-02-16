@@ -94,12 +94,12 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   |   |
-| Jonas   |  |
-| Gerben   |  |
+| Mike   | Worked on the wiki added documentation for the state machine, input handler and the timer. Also made a hotfix to convert inputhandler to actions and helped some of the other devs  |
+| Jonas   | Worked on the gravity its almost done. It has a small bug with the calculations |
+| Gerben   | Looked at pull request. Made some changes to the UI. Busy with the shader bug |
 | Keith   | Gone to a walk-along day on the HVA |
-| Lin   |  |
-| Nica   |  |
-| Raphael   |  |
-| Joshua   |  |
+| Lin   | Worked on the animations and made them better. Working on the stun and falling animations |
+| Nica   | DOne with the cutscenes and shared them into teams |
+| Raphael   | Almost done with the partical system and looking at the shaders |
+| Joshua   | Worked on all planet textures. Made a scene in Unity with all the planets and scale them. Working on the start screen. |
 </details>
