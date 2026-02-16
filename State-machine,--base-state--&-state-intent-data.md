@@ -1,4 +1,4 @@
-# State machine, base state & state intents
+# State machine, base state & state intent data
 
 ## General
 
