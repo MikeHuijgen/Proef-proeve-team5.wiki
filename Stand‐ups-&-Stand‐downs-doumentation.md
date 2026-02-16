@@ -83,21 +83,21 @@
 
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
-| Mike   |  |
-| Jonas   | |
-| Gerben   |  |
-| Keith   |  |
-| Lin   |  |
-| Nica   |  |
-| Raphael   |  |
-| Joshua   |  |
+| Mike   | Going to work on the wiki. |
+| Jonas   | Going to work on the movement. Making it work with custom gravity. |
+| Gerben   | Making the UI inputs working with the InputHandler and going to work on the checkpoint system. |
+| Keith   | Gone to a walk-along day on the HVA |
+| Lin   | finishing the animations on the player. Creating the dash, stun and falling animation |
+| Nica   | Working on the begin cutscene and the end cutscene. |
+| Raphael   | Starting with the partical system for the checkpoint. |
+| Joshua   | Busy with the texture for the planets. Also going to start on level design. |
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
 | Mike   |   |
 | Jonas   |  |
 | Gerben   |  |
-| Keith   |  |
+| Keith   | Gone to a walk-along day on the HVA |
 | Lin   |  |
 | Nica   |  |
 | Raphael   |  |
