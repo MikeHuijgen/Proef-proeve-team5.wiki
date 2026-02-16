@@ -22,3 +22,5 @@ This is the base class from where all the timers will inherit. It's a abstract c
 | UnPauseTimer() | The method to un puase the timer. |
 | PauseTimer() | The method to pause the timer. |
 | Tick(float deltaTime) | This is the method that lets the timer work. You need to put it in the `Update` method in the class where you want to use the timer. |
+
+### CountDownTimer.cs
