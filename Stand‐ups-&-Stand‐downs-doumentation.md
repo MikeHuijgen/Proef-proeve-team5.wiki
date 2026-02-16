@@ -1,3 +1,4 @@
+### Week 1
 <details>
   <summary>11/02/2026</summary>
 
@@ -76,6 +77,7 @@
 | Joshua   | The shybox is done. Imported everything in Unity. Unwrapped the models he made. |
 </details>
 
+### Week 2
 <details>
   <summary>16/02/2026</summary>
 
