@@ -3,7 +3,7 @@ Within this page we write all our documentation about all the mechanics we build
 
 ## Framework
 - [State machine, base state & state intent data](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/State-machine,--base-state--&-state-intent-data)
-- [Input handler](Link hier)
+- [Input handler](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Input-handler)
 
 
 
