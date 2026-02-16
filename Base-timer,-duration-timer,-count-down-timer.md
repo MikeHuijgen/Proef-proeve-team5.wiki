@@ -7,4 +7,11 @@ We wanted some timer classes to make it much easier for us to add timers in othe
 ### `BaseTimer.cs`
 This is the base class from where all the timers will inherit. It's a abstract class, so it can't be instantiated. In here all the base variables and methods are defined.
 
-| Variable names |  | 
+| Variable names | Explanation | 
+| ---- | ---- |
+| timer_duration (Float) | The time duration of the timer. |
+| current_time (Float) | The current time of the timer. |
+| is_timer_done (Bool) | Used to define if the timer is done or not. |
+| is_timer_paused (Bool) | For if the timer is paused. |  
+| IsTimerDone (Bool) | Returns the `is_timer_done`. |
+| GetCurrentTime (Float) | Returns the `current_time`. | 
