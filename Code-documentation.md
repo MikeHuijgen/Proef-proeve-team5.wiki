@@ -6,7 +6,7 @@ Within this page we write all our documentation about all the mechanics we build
 - [Input handler](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Input-handler)
 
 ## Tools
-
+- [Timers](Link)
 
 
    
