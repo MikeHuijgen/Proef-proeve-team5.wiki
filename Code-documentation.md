@@ -5,7 +5,7 @@ Within this page we write all our documentation about all the mechanics we build
 - [State machine, base state & state intent data](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/State-machine,--base-state--&-state-intent-data)
 - [Input handler](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Input-handler)
 
-## Utilities
+## Tools
 
 
 
