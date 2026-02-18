@@ -105,7 +105,7 @@
 </details>
 
 <details>
-  <summary>16/02/2026</summary>
+  <summary>18/02/2026</summary>
 
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
