@@ -118,4 +118,15 @@
 | Raphael   | Shaders fixen voor android. |
 | Joshua   | Models texturen en level design. |
 
+| Name       | Stand-down Documentation |
+| ---------- | ---------- |
+| Mike   | (Ziek) |
+| Jonas   | Gravity gefixt en een beginnetje gemaakt aan de jump |
+| Gerben   | Samen met keith de ui voor de movement gemaakt, merge requests nagekeken |
+| Keith   | Aan de camera gewerkt. |
+| Lin   | Character animations afgerond, ufo gemaakt en gerigd, alien gemaakt en gerigd en space station geanimeerd en gerigd |
+| Nica   | Death cutscene afgemaakt en ui afgemaakt. |
+| Raphael   | Shaders gefixt met werk aan black hole |
+| Joshua   | Schip onderdelen gemaakt voor de water level , folder structuur geupdate, werk aan textures en schok ding gemaakt. |
+
 </details>
