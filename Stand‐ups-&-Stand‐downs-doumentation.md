@@ -102,4 +102,15 @@
 | Nica   | DOne with the cutscenes and shared them into teams |
 | Raphael   | Almost done with the partical system and looking at the shaders |
 | Joshua   | Worked on all planet textures. Made a scene in Unity with all the planets and scale them. Working on the start screen. |
+
+| Name       | Stand-up Documentation |
+| ---------- | ---------- |
+| Mike   | (Ziek) |
+| Jonas   | Verder werken aan de planet movement gravity en als dat vandaag af komt verder kijken wat het volgende is wat aan de movement moet gebeuren. |
+| Gerben   | Ui mergen naar develop, met raphael kijken naar de black hole shader en beginnen aan een checkpont system |
+| Keith   | Camera afmaken, en verder kijken wat nodig is. |
+| Lin   | Verder met character animaties. |
+| Nica   | Death screen animatie maken, ui icoontjes revampen. |
+| Raphael   | Shaders fixen voor android. |
+| Joshua   | Models texturen en level design. |
 </details>
