@@ -102,6 +102,10 @@
 | Nica   | DOne with the cutscenes and shared them into teams |
 | Raphael   | Almost done with the partical system and looking at the shaders |
 | Joshua   | Worked on all planet textures. Made a scene in Unity with all the planets and scale them. Working on the start screen. |
+</details>
+
+<details>
+  <summary>16/02/2026</summary>
 
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
@@ -113,4 +117,5 @@
 | Nica   | Death screen animatie maken, ui icoontjes revampen. |
 | Raphael   | Shaders fixen voor android. |
 | Joshua   | Models texturen en level design. |
+
 </details>
