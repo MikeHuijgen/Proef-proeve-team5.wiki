@@ -130,3 +130,19 @@
 | Joshua   | Schip onderdelen gemaakt voor de water level , folder structuur geupdate, werk aan textures en schok ding gemaakt. |
 
 </details>
+
+<details>
+  <summary>19/02/2026</summary>
+
+| Name       | Stand-down Documentation |
+| ---------- | ---------- |
+| Mike   | (Ziek) |
+| Jonas   | Jump afgemaakt met coyote time en jump buffering |
+| Gerben   | Checkpoint system basis gemaakt en een build gemaakt voor de sprint |
+| Keith   | Launch lerp gemaakt |
+| Lin   | Hamster gemaakt en wat renders gemaakt |
+| Nica   | Start en quit knop gemaakt, alle asteroids getextured en een pull request aangemaakt |
+| Raphael   | Particle effect gefinished, bezig geweest met checkpoint texture en pull request aangemaakt |
+| Joshua   | Assets colliders gegeven en aan de powerpoint gewerkt |
+
+</details>
