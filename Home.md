@@ -6,7 +6,7 @@
   - [Stand-Ups & Stand-Downs documentation](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs-doumentation)
   - [Sprint planning](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Sprint-planning)
   - [Sprint review](link hier)
-  - [Sprint Retrospectives](link hier)
+  - [Sprint Retrospectives](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Sprint-retrospective)
 - [Version control](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Version-control)
   - [Github desktop](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Github-desktop)
 - [Fuctional design](link hier)
