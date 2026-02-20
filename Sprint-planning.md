@@ -11,10 +11,10 @@ We wanted to begin with the basic system for the game. The artist will work on t
 - Gerben:
   - Checkpoint system
   - Setting up the engine for Andriod build
-Jonas:
+- Jonas:
   - Making the player movement and gravity calculations
   - Creating the sprint review powerpoint
-Keith:
+- Keith:
   - Creating the camera system
 
 ### Artist
