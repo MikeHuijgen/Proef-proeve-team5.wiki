@@ -56,6 +56,7 @@ We wanted to begin with the basic system for the game. The artist will work on t
   - Particle effects PNG's gemaakt (3)
 
 ## Sprint 2
+We want to finish the game and make it fully playble. In this sprint the developers want to polish the movement and the camera system. We want to create the stun state and work on the obstacles and make it so the player gets stunned by the obstacles.   
 
 ### Developers:
 - Mike: 
@@ -63,9 +64,9 @@ We wanted to begin with the basic system for the game. The artist will work on t
 - Gerben:
   - 
 - Jonas:
-  - 
+  - finishing the player movement and making it work with the .
 - Keith:
-  - 
+  - Finishing the camera.
 
 ### Artist
 - Lin:
