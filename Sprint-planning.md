@@ -19,7 +19,16 @@ Keith:
 
 ### Artist
 - Lin:
-  - 
+  - Character design for player
+  - Player model
+  - player rig
+  - player animations (Idle, walkcycle, runcycle, jump, falling, landing, dash & stun)
+  - Enemy model
+  - Enemy rig
+  - Enemy animation (Idle & walkcycle)
+  - Spacestation rig & animation (door open)
+  - Ufo model & rig
+  - Hamster model
 - Raphael:
   -
 - Joshua:
