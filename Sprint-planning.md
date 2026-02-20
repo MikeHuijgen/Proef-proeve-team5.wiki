@@ -32,7 +32,15 @@ Keith:
 - Raphael:
   -
 - Joshua:
-  -
+  -concepten maken van de assets en planeten (thrusters platform, shocking platfrom, space station, escapepod.)
+  -planeten 3d modelen, en acuraat maken kwa size.
+  -all mijn concepts 3d maken, texturen en in unity zetten.
+  -level design in unity
+  - hdri maken en implementen.
+  - shocking particles 
+   
+
+
 - Nica:
   - Concepten tekenen van environments en assets
   - Alle Asteroids (4) gemodeld en getextured
