@@ -45,9 +45,6 @@ We wanted to begin with the basic system for the game. The artist will work on t
   - level design in unity
   - hdri maken en implementen.
   - shocking particles 
-   
-
-
 - Nica:
   - Concepten tekenen van environments en assets
   - Alle Asteroids (4) gemodeld en getextured
@@ -57,3 +54,25 @@ We wanted to begin with the basic system for the game. The artist will work on t
   - Beginning and Ending cutscene
   - Death screen
   - Particle effects PNG's gemaakt (3)
+
+## Sprint 2
+
+### Developers:
+- Mike: 
+  - 
+- Gerben:
+  - 
+- Jonas:
+  - 
+- Keith:
+  - 
+
+### Artist
+- Lin:
+  - 
+- Raphael:
+   -
+- Joshua:
+  - 
+- Nica:
+  - 
