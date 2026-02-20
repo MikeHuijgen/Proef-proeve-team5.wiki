@@ -14,4 +14,10 @@ We wanted to begin with the basic system for the game. The artist will work on t
 Jonas:
   - Making the player movement and gravity calculations
   - Creating the sprint review powerpoint
-Kieth
+Keith:
+  - Creating the camera system
+
+### Artist
+- Lin:
+  -
+- 
