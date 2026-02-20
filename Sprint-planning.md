@@ -25,4 +25,11 @@ Keith:
 - Joshua:
   -
 - Nica:
-  -
+  - Concepten tekenen van environments en assets
+  - Alle Asteroids (4) gemodeld en getextured
+  - Alle Ice Spikes (3) gemodeld en getextured
+  - Alle Ice Platforms (3) gemodeld en getextured
+  - Alle UI gemaakt (knoppen)
+  - Beginning and Ending cutscene
+  - Death screen
+  - Particle effects PNG's gemaakt (3)
