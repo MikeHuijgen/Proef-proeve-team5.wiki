@@ -16,6 +16,7 @@ We wanted to begin with the basic system for the game. The artist will work on t
   - Creating the sprint review powerpoint
 - Keith:
   - Creating the camera system
+  - Creating the planet travel
 
 ### Artist
 - Lin:
