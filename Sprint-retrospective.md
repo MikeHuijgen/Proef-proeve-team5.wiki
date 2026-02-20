@@ -10,3 +10,4 @@
   - One person worked on the presentation. Maybe next time with the whole team.
   - Show more work of the devs in the presentation.
   - Working more in teams.
+  - Using more Trello
