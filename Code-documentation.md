@@ -10,4 +10,4 @@ Within this page we write all our documentation about all the mechanics we build
 
 ## Shaders
 - [Watershader](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Watershader) 
-- [Blackhole shader](  
+- [Blackhole shader](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Blackhole)  
