@@ -1,5 +1,12 @@
 ## Retrospective sprint 1
 - What do we think was going good?
-  -
+  - Communication 
+  - Division of tasks
+  - Talking about mechanics and the logic behind it between the devs
+  - How fast we worked on our tasks
+  - Github went great without any problems.
+  - The team has fun and we work great together.
 - What do we thing could go better?
-  -
+  - One person worked on the presentation. Maybe next time with the whole team.
+  - Show more work of the devs in the presentation.
+  - Working more in teams.
