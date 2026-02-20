@@ -7,7 +7,7 @@ We wanted to begin with the basic system for the game. The artist will work on t
 - Mike: 
   - Creating the state machine and documentation
   - Timers for later use
-  - Wiki github (Code documentation, version control page and Github desktop page, pipeline for devs, ) 
+  - Wiki github (Code documentation, version control page and Github desktop page, pipeline for devs and code conventions) 
 - Gerben:
   - Checkpoint system
   - Setting up the engine for Andriod build
