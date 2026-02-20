@@ -1,4 +1,4 @@
-## Retrospective sprint 1
+## Retrospective sprint 1 | 20/02/2026
 - What do we think was going good?
   - Communication 
   - Division of tasks
