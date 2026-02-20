@@ -20,4 +20,9 @@ Keith:
 ### Artist
 - Lin:
   -
-- 
+- Raphael:
+  -
+- Joshua:
+  -
+- Nica:
+  -
