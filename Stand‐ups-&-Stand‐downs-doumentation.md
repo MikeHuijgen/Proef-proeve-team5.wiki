@@ -154,4 +154,15 @@
 | ---------- | ---------- |
 | For everyone | We going to have the sprint review and then make a new planning of sprint two. |
 
+| Name       | Stand-down Documentation |
+| ---------- | ---------- |
+| Mike   | Created some paged in the wiki and worked on the sprint planning for the dev. Also working on the stun state |
+| Jonas   | Try to make the movement smoother and try to make the movement better so you can walk on oneven surface |
+| Gerben   | Take some tasks for the sprint 2. |
+| Keith   | Worked with git and took some tasks for sprint 2 |
+| Lin   | Tried to recover animations after that implemented the animations in Unity |
+| Nica   | Created all ice spikes textures and implemented it in Unity |
+| Raphael   | Created some ducumentation for the water and black hole shader. Looking for sounds for the game. Textured the checkpoint|
+| Joshua   | Worked on the post processing. Did some planning for the next sprint. |
+
 </details>
