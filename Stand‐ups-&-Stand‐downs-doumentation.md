@@ -146,3 +146,12 @@
 | Joshua   | Assets colliders gegeven en aan de powerpoint gewerkt |
 
 </details>
+
+<details>
+  <summary>20/02/2026</summary>
+
+| Name       | Stand-up Documentation |
+| ---------- | ---------- |
+| For everyone | We going to have the sprint review and then make a new planning of sprint two. |
+
+</details>
