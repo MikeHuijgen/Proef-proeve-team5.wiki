@@ -56,17 +56,22 @@ We wanted to begin with the basic system for the game. The artist will work on t
   - Particle effects PNG's gemaakt (3)
 
 ## Sprint 2
-We want to finish the game and make it fully playble. In this sprint the developers want to polish the movement and the camera system. We want to create the stun state and work on the obstacles and make it so the player gets stunned by the obstacles.   
+We want to finish the game and make it fully playble. In this sprint the developers want to polish the movement and the camera system. We want to create the stun state and work on the obstacles and make it so the player gets stunned by the obstacles. We also want to work on the oxygen system it UI.   
 
 ### Developers:
 - Mike: 
-  - 
+  - Stun state
+  - Oxygen system
 - Gerben:
-  - 
+  - Working on the checkpoint
+  - obstacles
 - Jonas:
-  - finishing the player movement and making it work with the .
+  - Finishing the player movement and making it work with the state machine
+  - Creating the dash state
+  - Creating the basic enemies
 - Keith:
-  - Finishing the camera.
+  - Finishing the camera
+  - Oxygen system in game UI
 
 ### Artist
 - Lin:
