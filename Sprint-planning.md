@@ -77,10 +77,17 @@ From sprint 1 we take the movement, camera system and the checkpoint system user
 
 ### Artist
 - Lin:
-  - implementation of charachters (alien, charachter)  monkey animation, powerpoint.
+  - implementation of charachters (alien, charachter)  
+  - monkey animation
+  - powerpoint.
 - Raphael:
-   - model the monkey, sfx, modeling props, and level design. 
+   - model the monkey 
+   - sfx modeling props, and level design. 
 - Joshua:
-  - level design, post procesing, prop modeling/concepting. 
+  - level design
+  - post procesing 
+  - prop modeling/concepting. 
 - Nica:
-  - level design, making small props, powerpoint.
+  - level design
+  - making small props
+  - powerpoint.
