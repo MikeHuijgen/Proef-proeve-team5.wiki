@@ -30,7 +30,13 @@ We wanted to begin with the basic system for the game. The artist will work on t
   - Ufo model & rig
   - Hamster model
 - Raphael:
-  -
+    -Blackhole shader maken
+  - Watershader maken
+  - Shaders fixen na de switch van microsoft naar android
+  - Checkpoint maken
+  -Checkpoint systeem modelen, Texturen in unity zetten.
+  - Confeti particle systeem
+  - Electrische particle systeem
 - Joshua:
   - concepten maken van de assets en planeten (thrusters platform, shocking platfrom, space station, escapepod.)
   - planeten 3d modelen, en acuraat maken kwa size.
