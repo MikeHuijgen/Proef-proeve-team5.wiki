@@ -7,7 +7,12 @@ Within this page we write our code convention to make sure that the code is clea
 | Private    | Camelcase and the varaible always starts with an underscore. Example: _speedValue|
 | [SerializedField] private | Camelcase without the underscore. Example: turnSpeed|
 | Public     | We write publuc varaibales with Pascalcase. Example: MyVariable|
-| Protected  | Between words you need to use `_`. Example: my_protected_variable|      
+| Protected  | Between words you need to use `_`. Example: my_protected_variable|   
+
+#### private example:
+```c#
+private float _exampleVariable;
+```   
 
 ## Classes & structs
 | type       | convention |
@@ -28,7 +33,7 @@ Scopes are defined by using the [Allman brace](https://en.wikipedia.org/wiki/Ind
 Normal scope with allman brace:
 
 #### Example:
-```cs
+```c#
 If(true)
 {
    Var newVariable = oldVariable;
@@ -39,6 +44,6 @@ If(true)
 Scope without the allman brace:
 
 #### Example:
-```cs
+```c#
 If(true) DoSomethingElse();
 ```
