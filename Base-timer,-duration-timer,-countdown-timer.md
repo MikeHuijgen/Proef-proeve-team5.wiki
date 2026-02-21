@@ -93,7 +93,7 @@ public class CountdownTimer : BaseTimer
 
 ***
 
-### `Duration timer`
+### `DurationTimer.cs`
 
 This timer is used to count for x duration. You can give just like the countdown timer a parameter to define the timer duration. The only difference is that you don't have to fill in a paramater as it then just counts up without stopping.
 
