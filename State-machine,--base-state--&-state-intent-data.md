@@ -27,6 +27,91 @@ The state machine is a component on the player. The state machine purpose is to 
 | PopulateIntentDataToStateDictionary() | Convert the intentDataToStates array into this dictionary to make it easier to later check which intent is linked to which state. |
 | CheckInterruptPromission(BaseState newState) | The method will check if the newState has promission to interrupt the current state. |
 
+```c#
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class StateMachine : MonoBehaviour
+{
+    public static event Action<string> OnNewActiveState;
+
+    [SerializeField] private IntentToState[] intentDataToStates;
+    [SerializeField] private BaseState defaultState;
+    private BaseState _currentActiveState;
+    private Dictionary<StateIntentData, BaseState> _intentDataToStateDictionary;
+
+    private void Awake()
+    {
+        PopulateIntentDataToStateDictionary();
+        SwitchState(defaultState);
+    }
+
+    private void OnEnable() => InputHandler.Instance.OnNewStateIntent += OnNewStateIntent;
+
+    void OnDisable() => InputHandler.Instance.OnNewStateIntent -= OnNewStateIntent;
+
+    public void OnNewStateIntent(StateIntentData intentData)
+    {
+        var state = GetStateByIntentData(intentData);
+        if (!CheckAllConditions(state)) return;
+
+        SwitchState(state);
+    }
+
+    private bool CheckAllConditions(BaseState newState)
+    {
+        if (newState == null 
+        || newState == _currentActiveState 
+        || !CheckInterruptPermission(newState)) return false;
+        return true;
+    }
+
+    private void SwitchState(BaseState newState)
+    {
+        _currentActiveState?.StateExit();
+        _currentActiveState = newState;
+        _currentActiveState?.StateEnter(OnStateCompleted);
+
+        OnNewActiveState?.Invoke(newState.ToString());
+    }
+
+    private void Update() => _currentActiveState?.StateUpdate(Time.deltaTime);
+
+    private BaseState GetStateByIntentData(StateIntentData intentData)
+    {
+        _intentDataToStateDictionary.TryGetValue(intentData, out var state);
+        return state;
+    }
+
+    private void OnStateCompleted() => SwitchState(defaultState);
+
+    private void PopulateIntentDataToStateDictionary()
+    {
+        _intentDataToStateDictionary = new Dictionary<StateIntentData, BaseState>();
+
+        foreach (var intentDataToState in intentDataToStates)
+        {
+            if (_intentDataToStateDictionary.ContainsKey(intentDataToState.stateIntentData)) continue;
+            _intentDataToStateDictionary.Add(intentDataToState.stateIntentData, intentDataToState.state);
+        }
+    }
+
+    private bool CheckInterruptPermission(BaseState newState)
+    {
+        if (_currentActiveState == null) return false;
+
+        foreach (var interruptPermission in _currentActiveState.GetInterruptPermission)
+        {
+            if (interruptPermission != newState) continue;
+            return true;
+        }
+
+        return false;
+    }
+}
+```
+
 ***
 
 ### Base state
@@ -46,6 +131,25 @@ The different states are located on the player. Every state is inheritence the b
 | StateEnter(Action onStateCompleted) | This method will be called when the state machine starts with this state. The enter will only get called once. |
 | StateUpdate(float deltaTime) | This is the update for the states. In the state machine this method is called in the Update method. |
 | StateExit() | It's the same as the enter method only this is when the state is switched and has to exit. |
+
+```c#
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+public abstract class BaseState : MonoBehaviour
+{
+    [SerializeField] private List<BaseState> stateInterruptPermission = new List<BaseState>();
+    [SerializeField] private bool isGroundedState = true;
+    protected Action _onStateCompleted;
+
+    public abstract void StateEnter(Action onStateCompleted);
+    public abstract void StateUpdate(float deltaTime);
+    public abstract void StateExit();
+
+    public List<BaseState> GetInterruptPermission => stateInterruptPermission;
+}
+```
 
 ***
 
