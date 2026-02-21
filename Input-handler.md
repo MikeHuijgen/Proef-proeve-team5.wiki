@@ -19,3 +19,71 @@ The input handler is the central place were we handle input reads and respond to
 | PopulateDictionaryWithIdAndIntent() | The method takes the `inputToIntents` and populate the dictionary. You can see we don't do the `Input action reference` as the key  but the id. We do this because the context is an input action and not an input action reference, so we can't compare them. This is why we get the id and use this as the key in the dictionary. |
 | GetIntentDataByInputId(InputAction.CallbackContext context) | This is the method were we get the intent data from the dictionary using the input action id. |
 | GetMoveValue() | Reads the move value from the move action and returns it. |
+
+```c#
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+[RequireComponent(typeof(PlayerInput))]
+public class InputHandler : MonoBehaviour
+{
+    public static InputHandler Instance;
+    public event Action<StateIntentData> OnNewStateIntent;
+
+    [SerializeField] private PlayerInput playerInput;
+    [SerializeField] private InputToIntent[] inputToIntents;
+
+    private Dictionary<Guid, StateIntentData> _idToIntent;
+
+    private void Awake()
+    {
+        if (Instance != null) Destroy(gameObject);
+        Instance = this;
+
+        PopulateDictionaryWithIdAndIntent();
+    }
+
+    private void OnEnable()
+    {
+        playerInput.actions["Move"].performed += OnIntentInputDetected;
+    }
+
+    private void OnDisable()
+    {
+        playerInput.actions["Move"].performed -= OnIntentInputDetected;      
+    }
+
+    private void OnIntentInputDetected(InputAction.CallbackContext context)
+    {
+        var stateIntentData = GetIntentDataByInputId(context);
+        if(stateIntentData == null) return;
+        OnNewStateIntent?.Invoke( stateIntentData);
+    }
+
+    private void PopulateDictionaryWithIdAndIntent()
+    {
+        _idToIntent = new Dictionary<Guid, StateIntentData>();
+
+        foreach (var inputToIntent in inputToIntents)
+        {
+            var reference = inputToIntent.inputActionReference;
+            if (reference == null && reference.action == null) continue;
+
+            _idToIntent[reference.action.id] = inputToIntent.intentSO;
+        }
+    }
+
+    private StateIntentData GetIntentDataByInputId(InputAction.CallbackContext context)
+    {
+        var action = context.action;
+        if (action == null) return null;
+        _idToIntent.TryGetValue(action.id, out var intentData);
+        return intentData;
+    }
+
+    public Vector2 GetMoveValue() => playerInput.actions["Move"].ReadValue<Vector2>();
+}
+
+```
