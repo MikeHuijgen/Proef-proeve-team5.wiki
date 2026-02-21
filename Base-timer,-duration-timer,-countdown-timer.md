@@ -15,13 +15,16 @@ This is the base class from where all the timers will inherit. It's a abstract c
 | is_timer_paused (Bool) | For if the timer is paused. |  
 | IsTimerDone (Bool) | Returns the `is_timer_done`. |
 | GetCurrentTime (Float) | Returns the `current_time`. | 
+| is_timer_active (Bool) | The bool that says if the timer is active or not. |
 
 | Methods names | Explanation | 
 | ---- | ---- |
-| RestartTimer() | Used to restart the timer for if we ever need it. |
+| RestartTimer() | Used to restart the timer for if we ever need it. Every timer can override this method to add logic. |
 | UnPauseTimer() | The method to un puase the timer. |
 | PauseTimer() | The method to pause the timer. |
 | Tick(float deltaTime) | This is the method that lets the timer work. You need to put it in the `Update` method in the class where you want to use the timer. |
+| StartTimer() | This method will set the `is_timer_active ` to true to activate the timer. |
+| StopTimer() | It will set `is_timer_active ` to false and calls the `ResetTimer()` method. |
 
 ### CountDownTimer.cs
 
