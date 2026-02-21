@@ -19,7 +19,7 @@ This is the base class from where all the timers will inherit. It's a abstract c
 
 | Methods names | Explanation | 
 | ---- | ---- |
-| RestartTimer() | Used to restart the timer for if we ever need it. Every timer can override this method to add logic. |
+| ResetTimer() | Used to reset the timer for if we ever need it. Every timer can override this method to add logic. |
 | UnPauseTimer() | The method to un puase the timer. |
 | PauseTimer() | The method to pause the timer. |
 | Tick(float deltaTime) | This is the method that lets the timer work. You need to put it in the `Update` method in the class where you want to use the timer. |
@@ -41,4 +41,7 @@ This timer is used to count for x duration. You can give just like the countdown
 
 | Method names | Explanation | 
 | ---- | ---- |
+| DurationTimer() | The constructor without an argument. You can use this to make the timer just count up till you stop it manually. |
+| DurationTimer(float timeDuration) | The constructor with the time duration argument. Saves the duration time and reset the timer. |
+| Tick(float deltaTime) | It overrides the Tick method from the Timer class to use it's own logic. |
 
