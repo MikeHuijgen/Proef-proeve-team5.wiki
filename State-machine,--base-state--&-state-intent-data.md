@@ -27,7 +27,7 @@ The state machine is a component on the player. The state machine purpose is to 
 | PopulateIntentDataToStateDictionary() | Convert the intentDataToStates array into this dictionary to make it easier to later check which intent is linked to which state. |
 | CheckInterruptPromission(BaseState newState) | The method will check if the newState has promission to interrupt the current state. |
 
-#### StateMachine class
+#### StateMachine code
 
 ```c#
 using System;
@@ -134,7 +134,7 @@ The different states are located on the player. Every state is inheritence the b
 | StateUpdate(float deltaTime) | This is the update for the states. In the state machine this method is called in the Update method. |
 | StateExit() | It's the same as the enter method only this is when the state is switched and has to exit. |
 
-#### BaseState class
+#### BaseState code
 
 ```c#
 using System;
