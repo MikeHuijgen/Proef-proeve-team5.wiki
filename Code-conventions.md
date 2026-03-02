@@ -1,27 +1,24 @@
-code conventions
-Within this page we write our code convention to make sure that the code is clean and readable.
-
 ## Variables 
 
 ### [SerializedField] private
-For this field we use normal camelCase.
+For this field we use normal `camelCase`.
 
 ```c#
 [SerializedField] private float variable;
 ```
 
 ### Private 
-For the private field we use camelCase and the name starts with `_`.
+For the private field we use `camelCase` and the name starts with `_`.
 
 ```c#
 private float _variable;
 ``` 
 
 ### Public 
-For the public field we use PascalCase.
+For the public field we use `PascalCase`.
 
 ```c#
-Public float Variable;
+public float Variable;
 ```  
 
 ### Protected
@@ -37,6 +34,26 @@ protected float my_variable;
 | Classes    | It has to say what the class is doing. So not random names, but names like InputHandler, Timer or Checkpoint system|
 | Base classes | When you want to create a class that acts als the base class for inheritance the class always have to start with the word `Base`. Also the class always have to be abstract as we never want a base class instantiated in the scene.| 
 | Structs    | Structs use the same rules as classes|
+
+### Classes
+Classes are always writen in `PascalCase`. Also the name need to explain the class and what it does.
+
+```c#
+private class MyClass()
+{
+
+}
+```
+
+### Structs
+Structs just like classes they are always writen in `PascalCase`. 
+
+```c#
+private struct MyStruct()
+{
+
+}
+```
 
 ## Events
 | type       | convention |
