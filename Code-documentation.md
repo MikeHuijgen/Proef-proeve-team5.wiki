@@ -4,10 +4,13 @@ Within this page we write all our documentation about all the mechanics we build
 ## Framework
 - [State machine, base state & state intent data](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/State-machine,--base-state--&-state-intent-data)
 - [Input handler](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Input-handler)
-- [Oxygen-component, oxygen UI and oxygen station](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Oxygen-component,-oxygen-UI-and-oxygen-station)
+- [Oxygen-component and oxygen station](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Oxygen-component,-oxygen-UI-and-oxygen-station)
 
 ## Tools
 - [Base timer, duration timer, countdown timer](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Base-timer,-duration-timer,-countdown-timer)
+
+## UI
+- [oxygen UI]()
 
 ## Shaders
 - [Watershader](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Watershader) 
