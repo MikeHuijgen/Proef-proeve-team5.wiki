@@ -57,6 +57,22 @@ private struct MyStruct()
 ## Methods
 All methods always use `PascalCase`. 
 
+```c#
+private void MyMethod()
+{
+
+}
+```
+
+For methods with arguments we write the arguments in `camelCase`.
+
+```c#
+private void MyMethod(float myArgument)
+{
+
+}
+```
+
 ***
 
 ## Events
