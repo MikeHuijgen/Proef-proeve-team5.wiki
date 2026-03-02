@@ -28,12 +28,9 @@ For the protected field we use `_` between every word.
 protected float my_variable;
 ```  
 
+***
+
 ## Classes & structs
-| type       | convention |
-| ---------- | ---------- |
-| Classes    | It has to say what the class is doing. So not random names, but names like InputHandler, Timer or Checkpoint system|
-| Base classes | When you want to create a class that acts als the base class for inheritance the class always have to start with the word `Base`. Also the class always have to be abstract as we never want a base class instantiated in the scene.| 
-| Structs    | Structs use the same rules as classes|
 
 ### Classes
 Classes are always writen in `PascalCase`. Also the name need to explain the class and what it does.
@@ -55,29 +52,58 @@ private struct MyStruct()
 }
 ```
 
+***
+
 ## Events
-| type       | convention |
-| ---------- | ---------- |
-| Any        | Pascalcase and always start with On. Example: OnEvent()|
+All types of events are always writen with `PascalCase` and always starts with `On`.
+
+```c#
+public event Action OnAction;
+```
+
+```c#
+public eventHandler OnEventHandler;
+```
+
+```c#
+public UnityEvent OnUnityEvent;
+```
+
+***
 
 ## Scopes
-
 Scopes are defined by using the [Allman brace](https://en.wikipedia.org/wiki/Indentation_style#Allman_style). If a scope only has one line we don't use the brace, but we put the line of code after the scope.
 
 Normal scope with allman brace:
 
-#### Example:
 ```c#
-If(true)
+if (true)
 {
-   Var newVariable = oldVariable;
-   DoSomething(newVariable);
+   DoSomething();
+}
+else
+{
+   DoSomethingElse();
 }
 ```
 
 Scope without the allman brace:
 
-#### Example:
 ```c#
-If(true) DoSomethingElse();
+if(true) DoSomethingElse();
 ```
+
+***
+
+## Lamda
+You can use a lamba if your method has only one line of logic or a variable reference to a different variable. 
+
+```c#
+private void SomeMethod() => DoSomething();
+```
+
+```c#
+public float Speed => _speed;
+```
+
+
