@@ -20,6 +20,8 @@ The input handler is the central place were we handle input reads and respond to
 | GetIntentDataByInputId(InputAction.CallbackContext context) | This is the method were we get the intent data from the dictionary using the input action id. |
 | GetMoveValue() | Reads the move value from the move action and returns it. |
 
+#### InputHandler code
+
 ```c#
 using System;
 using System.Collections.Generic;
