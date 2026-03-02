@@ -167,20 +167,20 @@
 
 </details>
 
-### Week 2
+### Week 3
 <details>
   <summary>02/03/2026</summary>
 
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
-| Mike   |  |
-| Jonas   |  |
-| Gerben   |  |
-| Keith   |  |
-| Lin   |  |
-| Nica   |  |
-| Raphael   |  |
-| Joshua   |  |
+| Mike   | Going to work on the oxygen system and checking the wiki and researching for fuctional design and technical design |
+| Jonas   | Going to intergrate the player movement into the state machine |
+| Gerben   | Polish the checkpoint and maybe starting working on the environment coding (Obstacles) |
+| Keith   | Going to finish the camera and working on the launch player to planets |
+| Lin   | Implementing the models and animaties into Unity. Checking if everything works  |
+| Nica   | Working on the satilite models and documenting on the wiki |
+| Raphael   | Checking if everything is set up correctly inside Unity and going to find some sounds for the game |
+| Joshua   | Going to work on post processing and going to make some partical props and trying to finish the level design. |
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
