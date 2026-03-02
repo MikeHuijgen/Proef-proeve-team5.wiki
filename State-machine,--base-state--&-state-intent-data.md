@@ -28,6 +28,7 @@ The state machine is a component on the player. The state machine purpose is to 
 | CheckInterruptPromission(BaseState newState) | The method will check if the newState has promission to interrupt the current state. |
 
 #### StateMachine class
+
 ```c#
 using System;
 using System.Collections.Generic;
