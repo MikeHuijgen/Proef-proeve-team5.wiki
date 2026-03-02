@@ -10,7 +10,7 @@ Within this page we write all our documentation about all the mechanics we build
 - [Base timer, duration timer, countdown timer](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Base-timer,-duration-timer,-countdown-timer)
 
 ## UI
-- [Oxygen UI]()
+- [Oxygen UI](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/OxygenUI)
 
 ## Shaders
 - [Watershader](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Watershader) 
