@@ -4,7 +4,7 @@ This system is seperated into three classes. The oxygen component that handles t
 ### Oxygen component
 The oxygen component is the class that handles the basics of the player ogygen. This class holds the oxygen value and will decrease it every frame with `Time.DeltaTime`. It also has a method that will increase the oxygen with a given amount. This method will be caled from the oxygen station. 
 
-### `OxygenComponent code explanation`
+#### `OxygenComponent code explanation`
 | Variable name | Explanation |
 | ----- | ------ |
 | maxOxygen (Float) | The maximum oxygen the player can have. The default is 100 |
@@ -74,5 +74,43 @@ public class OxygenComponent : MonoBehaviour
 
     public void ExitOxygenStation() => _isRefillingOxygen = false;
 }
-
 ```
+
+***
+
+### Oxygen UI
+This a simple UI element. This just shows the current oxygen value on a text mesh pro text.
+
+#### `Oxygen UI code explanation`
+
+| Variable name | Explanation |
+| ----- | ------ |
+| oxygenValueText (TextMeshProUGUI) | An reference to the text mesh pro text object |
+
+| Method name | Explanation |
+| ----- | ------ |
+| OnUpdatedOxygen(float newOxygenValue) | Updates the text with the new oxygen value |
+
+#### Oxygen UI
+
+```c#
+using System;
+using UnityEngine;
+using TMPro;
+
+public class OxygenUI : MonoBehaviour
+{
+    [SerializeField] private TextMeshProUGUI oxygenValueText;
+
+    void OnEnable() => OxygenComponent.OnUpdatedOxygen += OnUpdatedOxygen;
+    void OnDisable() => OxygenComponent.OnUpdatedOxygen -= OnUpdatedOxygen;
+
+    private void OnUpdatedOxygen(float newOxygenValue) => oxygenValueText.text = $"Oxygen: {newOxygenValue.ToString("F2")}";
+}
+```
+
+***
+
+### 
+ 
+
