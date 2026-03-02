@@ -1,5 +1,5 @@
 ## General
-This system is seperated into three classes. The oxygen component that handles the oxygen for the player, the ocygen UI that just handles the UI text of the oxygen and the oxygen station that handles filling the oxygen when the player is close.
+This system is seperated into three classes. The oxygen component that handles the oxygen for the player and the oxygen station that handles filling the oxygen when the player is close.
 
 ### Oxygen component
 The oxygen component is the class that handles the basics of the player ogygen. This class holds the oxygen value and will decrease it every frame with `Time.DeltaTime`. It also has a method that will increase the oxygen with a given amount. This method will be caled from the oxygen station. 
