@@ -166,3 +166,30 @@
 | Joshua   | Worked on the post processing. Did some planning for the next sprint. |
 
 </details>
+
+### Week 2
+<details>
+  <summary>02/03/2026</summary>
+
+| Name       | Stand-up Documentation |
+| ---------- | ---------- |
+| Mike   |  |
+| Jonas   |  |
+| Gerben   |  |
+| Keith   |  |
+| Lin   |  |
+| Nica   |  |
+| Raphael   |  |
+| Joshua   |  |
+
+| Name       | Stand-down Documentation |
+| ---------- | ---------- |
+| Mike   |   |
+| Jonas   |  |
+| Gerben   |  |
+| Keith   |  |
+| Lin   |  |
+| Nica   |  |
+| Raphael   |  |
+| Joshua   |  |
+</details>
