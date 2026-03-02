@@ -184,12 +184,12 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   |   |
-| Jonas   |  |
-| Gerben   |  |
-| Keith   |  |
-| Lin   |  |
-| Nica   |  |
-| Raphael   |  |
-| Joshua   |  |
+| Mike   | Worked on the oxygen system. Made documentation of the oxygen system in the wiki and changed the code conventions in the wiki |
+| Jonas   | Implemented the movement into the state machine. Also working on the implementation with the jump state |
+| Gerben   | Worked on polishing the checkpoint system. Almost done |
+| Keith   | Implemented the input handler with the camera system. Researching how to make the camera work better. left move right turn with the camera. |
+| Lin   | Went home because she felt sick |
+| Nica   | Done with the satilite models and put them into Unity |
+| Raphael   | Worked on the texture of the checkpoint. Changed the names to the conventions. Found some sounds for in the game |
+| Joshua   | Worked on assets for in the level. Was gone for a bit to do dutch exames |
 </details>
