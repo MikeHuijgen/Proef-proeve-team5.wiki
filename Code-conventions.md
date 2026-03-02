@@ -54,6 +54,11 @@ private struct MyStruct()
 
 ***
 
+## Methods
+All methods always use `PascalCase`. 
+
+***
+
 ## Events
 All types of events are always writen with `PascalCase` and always starts with `On`.
 
