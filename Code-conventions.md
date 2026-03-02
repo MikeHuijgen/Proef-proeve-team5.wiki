@@ -95,8 +95,8 @@ if(true) DoSomethingElse();
 
 ***
 
-## Lamda
-You can use a lamba if your method has only one line of logic or a variable reference to a different variable. 
+## lambda
+You can use a lambda if your method has only one line of logic or a variable reference to a different variable. 
 
 ```c#
 private void SomeMethod() => DoSomething();
