@@ -106,4 +106,27 @@ private void SomeMethod() => DoSomething();
 public float Speed => _speed;
 ```
 
+***
+
+## Enums
+We Always start with `E` and `PascalCase`.
+
+```c#
+public enum EMyEnumType
+{
+
+}
+```
+
+***
+
+## Interfaces
+With an interface we always start with `I`.
+
+```c#
+public interface IMyInterface
+{
+
+}
+```
 
