@@ -4,7 +4,7 @@
 
 We wanted some timer classes to make it much easier for us to add timers in other classes without rewriting a timer method. You have two different timers. The `duration timer` and the `countdown timer`. To use the timers you have to instantiate the classes. You need to make a variable and use the `new` keyword. As example `var timer = new CountDownTimer(reloadSpeed);`. This is also the same for the duration timer, however you can also don't have to give a parameter as the timer will just count up without stopping.  
 
-#### `BaseTimer.cs`
+#### `BaseTimer.cs code explanation`
 This is the base class from where all the timers will inherit. It's a abstract class, so it can't be instantiated. In here all the base variables and methods are defined.
 
 | Variable names | Explanation | 
@@ -58,7 +58,7 @@ public abstract class Timer
 
 ***
 
-#### CountDownTimer.cs
+#### `CountDownTimer.cs code explanation`
 
 This timer is used for countdowns. You can give a float as a parameter that will be the timer duration. 
 
@@ -97,7 +97,7 @@ public class CountdownTimer : BaseTimer
 
 ***
 
-#### `DurationTimer.cs`
+#### `DurationTimer.cs code explanation`
 
 This timer is used to count for x duration. You can give just like the countdown timer a parameter to define the timer duration. The only difference is that you don't have to fill in a paramater as it then just counts up without stopping.
 
