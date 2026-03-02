@@ -4,6 +4,7 @@ This system is seperated into three classes. The oxygen component that handles t
 ### Oxygen component
 The oxygen component is the class that handles the basics of the player ogygen. This class holds the oxygen value and will decrease it every frame with `Time.DeltaTime`. It also has a method that will increase the oxygen with a given amount. This method will be caled from the oxygen station. 
 
+### `OxygenComponent code explanation`
 | Variable name | Explanation |
 | ----- | ------ |
 | maxOxygen (Float) | The maximum oxygen the player can have. The default is 100 |
@@ -19,3 +20,59 @@ The oxygen component is the class that handles the basics of the player ogygen. 
 | DecreaseOxygen() | This will decrease `_currentOxygen` by delta time every frame |
 | ResetOxygen() | Reset all the avlues to there default |
 | ExitOxygenStation() | This will let the class know that the player exit the oxygen station |
+
+#### OxygenComponent code
+
+```c#
+using System;
+using UnityEngine;
+using UnityEngine.Events;
+
+public class OxygenComponent : MonoBehaviour
+{
+    [SerializeField] private float maxOxygen = 100f;
+    public UnityEvent OnNoOxygenLeft = new UnityEvent();
+    public static event Action<float> OnUpdatedOxygen;
+
+    private float _currentOxygen;
+    private bool _isRefillingOxygen;
+    private bool _oxygenIsMaxed;
+
+    private void Awake() => ResetOxygen();
+    private void Update() => DecreaseOxygen();
+
+    public void RefillOxygenByAmount(float amount)
+    {
+        if (_oxygenIsMaxed) return;
+        _isRefillingOxygen = true;
+        _currentOxygen += amount;
+        OnUpdatedOxygen?.Invoke(_currentOxygen);
+
+        if (_currentOxygen < maxOxygen) return;
+        _oxygenIsMaxed = true;
+        _currentOxygen = maxOxygen;
+    }
+
+    private void DecreaseOxygen()
+    {
+        if (_isRefillingOxygen) return;
+        _oxygenIsMaxed = false;
+        _currentOxygen -= Time.deltaTime;
+        OnUpdatedOxygen?.Invoke(_currentOxygen);
+
+        if (_currentOxygen > 0) return;
+        OnNoOxygenLeft?.Invoke();
+    }
+
+    private void ResetOxygen()
+    {
+        _currentOxygen = maxOxygen;
+        _isRefillingOxygen = false;
+        _oxygenIsMaxed = true;
+        OnUpdatedOxygen?.Invoke(_currentOxygen);
+    }
+
+    public void ExitOxygenStation() => _isRefillingOxygen = false;
+}
+
+```
