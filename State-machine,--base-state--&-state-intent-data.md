@@ -120,7 +120,7 @@ public class StateMachine : MonoBehaviour
 
 The different states are located on the player. Every state is inheritence the base state. In the base state are all the basic logic methods and variables that all states need. When the state is entered it will safe the `OnStateCompleted` to an action, so it can be later used to define if the state is completed. For every action a player neds there is a state. This means all the logic is separated and beacuse of that, it makes it a lot more flexible to add or remove new states or logic.
 
-#### `BaseState.cs explanation`
+#### `BaseState.cs code explanation`
 | Variable name | Explanation |
 |------ |------|
 | stateInterruptPromission (List<BaseStates>) | In this list you can add or remove the states that have promission to interrupt this state. |
