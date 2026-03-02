@@ -1,18 +1,35 @@
 code conventions
 Within this page we write our code convention to make sure that the code is clean and readable.
 
-## Variables
-| type       | convention |
-| ---------- | ---------- |
-| Private    | Camelcase and the varaible always starts with an underscore. Example: _speedValue|
-| [SerializedField] private | Camelcase without the underscore. Example: turnSpeed|
-| Public     | We write publuc varaibales with Pascalcase. Example: MyVariable|
-| Protected  | Between words you need to use `_`. Example: my_protected_variable|   
+## Variables 
 
-#### private example:
+### [SerializedField] private
+For this field we use normal camelCase.
+
 ```c#
-private float _exampleVariable;
-```   
+[SerializedField] private float variable;
+```
+
+### Private 
+For the private field we use camelCase and the name starts with `_`.
+
+```c#
+private float _variable;
+``` 
+
+### Public 
+For the public field we use PascalCase.
+
+```c#
+Public float Variable;
+```  
+
+### Protected
+For the protected field we use `_` between every word.  
+
+```c#
+protected float my_variable;
+```  
 
 ## Classes & structs
 | type       | convention |
