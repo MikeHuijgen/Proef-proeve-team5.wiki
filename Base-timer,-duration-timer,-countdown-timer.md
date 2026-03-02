@@ -26,6 +26,8 @@ This is the base class from where all the timers will inherit. It's a abstract c
 | StartTimer() | This method will set the `is_timer_active ` to true to activate the timer. |
 | StopTimer() | It will set `is_timer_active ` to false and calls the `ResetTimer()` method. |
 
+#### Timer code
+
 ```c#
 public abstract class Timer 
 {
@@ -65,6 +67,8 @@ This timer is used for countdowns. You can give a float as a parameter that will
 | CountdownTimer(float timeDuration) | This is the constructor. When you create a new instance of the timer you call this. |
 | Tick(float deltaTime) | It overrides the Tick method from the Timer class to use it's own logic. |
 
+#### CountdownTimer code
+
 ```c#
 public class CountdownTimer : BaseTimer
 {
@@ -102,6 +106,8 @@ This timer is used to count for x duration. You can give just like the countdown
 | DurationTimer() | The constructor without an argument. You can use this to make the timer just count up till you stop it manually. |
 | DurationTimer(float timeDuration) | The constructor with the time duration argument. Saves the duration time and reset the timer. |
 | Tick(float deltaTime) | It overrides the Tick method from the Timer class to use it's own logic. |
+
+#### DurationTimer code
 
 ```c#
 public class DurationTimer : BaseTimer
