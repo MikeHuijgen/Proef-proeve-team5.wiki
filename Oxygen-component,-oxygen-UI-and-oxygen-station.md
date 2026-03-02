@@ -4,7 +4,7 @@ This system is seperated into three classes. The oxygen component that handles t
 ### Oxygen component
 The oxygen component is the class that handles the basics of the player ogygen. This class holds the oxygen value and will decrease it every frame with `Time.DeltaTime`. It also has a method that will increase the oxygen with a given amount. This method will be caled from the oxygen station. 
 
-#### `OxygenComponent code explanation`
+#### `OxygenComponent.cs code explanation`
 | Variable name | Explanation |
 | ----- | ------ |
 | maxOxygen (Float) | The maximum oxygen the player can have. The default is 100 |
@@ -21,7 +21,7 @@ The oxygen component is the class that handles the basics of the player ogygen. 
 | ResetOxygen() | Reset all the avlues to there default |
 | ExitOxygenStation() | This will let the class know that the player exit the oxygen station |
 
-#### OxygenComponent code
+#### Code snippet
 
 ```c#
 using System;
@@ -81,7 +81,7 @@ public class OxygenComponent : MonoBehaviour
 ### Oxygen UI
 This a simple UI element. This just shows the current oxygen value on a text mesh pro text.
 
-#### `Oxygen UI code explanation`
+#### `OxygenUI.cs code explanation`
 
 | Variable name | Explanation |
 | ----- | ------ |
@@ -91,7 +91,7 @@ This a simple UI element. This just shows the current oxygen value on a text mes
 | ----- | ------ |
 | OnUpdatedOxygen(float newOxygenValue) | Updates the text with the new oxygen value |
 
-#### Oxygen UI
+#### Code snippet 
 
 ```c#
 using System;
@@ -111,6 +111,42 @@ public class OxygenUI : MonoBehaviour
 
 ***
 
-### 
- 
+### Oxygen station
 
+This will be the point were the player can refill their oxygen. This works with a simple box collider. When the player enters it will call the `RefillOxygenByAmount` method. 
+
+#### `OxygenStation.cs explanation`
+| Variable name | Explanation |
+| ----- | ------ |
+| refillAmountPerSecond (Float) | The amount it will refill the oxygen per second. This value multiplied by Time.DeltaTime and then it's send to the oxygen component|
+| _oxygenComponent (OxygenComponent) | Reference to the oxygen component on the player |
+
+#### Code snippet
+
+```c#
+using System;
+using UnityEngine;
+
+public class OxygenStation : MonoBehaviour
+{
+    [SerializeField] private float refillAmountPerSecond = 3f;
+    private OxygenComponent _oxygenComponent;
+
+    private void Update()
+    {
+        if (_oxygenComponent == null) return;
+        _oxygenComponent.RefillOxygenByAmount(refillAmountPerSecond * Time.deltaTime);
+    } 
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (!other.TryGetComponent<OxygenComponent>(out _oxygenComponent)) return;
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+        _oxygenComponent.ExitOxygenStation();
+        _oxygenComponent = null;
+    }
+}
+```
