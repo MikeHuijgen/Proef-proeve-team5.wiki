@@ -193,3 +193,29 @@
 | Raphael   | Worked on the texture of the checkpoint. Changed the names to the conventions. Found some sounds for in the game |
 | Joshua   | Worked on assets for in the level. Was gone for a bit to do dutch exames |
 </details>
+
+<details>
+  <summary>02/03/2026</summary>
+
+| Name       | Stand-up Documentation |
+| ---------- | ---------- |
+| Mike   |  |
+| Jonas   |  |
+| Gerben   |  |
+| Keith   | |
+| Lin   |   |
+| Nica   |  |
+| Raphael   |  |
+| Joshua   |  |
+
+| Name       | Stand-down Documentation |
+| ---------- | ---------- |
+| Mike   |  |
+| Jonas   |  |
+| Gerben   |  |
+| Keith   |  |
+| Lin   |  |
+| Nica   | |
+| Raphael   |  |
+| Joshua   |  |
+</details>
