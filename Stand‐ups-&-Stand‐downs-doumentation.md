@@ -210,12 +210,12 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   |  |
-| Jonas   |  |
-| Gerben   |  |
-| Keith   |  |
-| Lin   |  |
-| Nica   | |
-| Raphael   |  |
-| Joshua   |  |
+| Mike   | Worked on the wiki. Asked feeback to Erwin about the Wiki. Helped Jonas with the state machine implemtation with the movement. Also helped Keith with thinking about the camera system |
+| Jonas   | Worked with Mike with the state machine and movement implementatie. Thats 90% done only the jump buffer needs to work. |
+| Gerben   | Finished the checkpoint can be merged. Worked on platforms and testing them. |
+| Keith   | Worked on the canon machanic and putr a pull request on github. Worked on the camera system. |
+| Lin   | Implemented the alien and the UFO. Still struggling with the animations from the player. |
+| Nica   | Worked on documentation for the artist.  |
+| Raphael   | Worked on documention for his art. Asked feedback from teachers about documentation. |
+| Joshua   | Textured on assets and imported them inside Unity. |
 </details>
