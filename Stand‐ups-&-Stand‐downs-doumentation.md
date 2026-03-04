@@ -199,14 +199,14 @@
 
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
-| Mike   |  |
-| Jonas   |  |
-| Gerben   |  |
-| Keith   | |
-| Lin   |   |
-| Nica   |  |
-| Raphael   |  |
-| Joshua   |  |
+| Mike   | Working on the readme, technical design and functional design. Going through some pull requests |
+| Jonas   | Making the air move state so you can move in the air. |
+| Gerben   | Creating a pull request for the checkpoint. Making some environment coding. |
+| Keith   | Polishing the canon machanic and working on the camera |
+| Lin   | Trying to make the animations work with importing to Unity. Implementing other work that she made in blender |
+| Nica   | Creating some documentation and going to work on some more props for the environment |
+| Raphael   | Creating some documentation on the wiki. Going to help with making some extra props |
+| Joshua   | Implementing textures and every model inside Unity. Doing some testing so we know everything work. |
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
