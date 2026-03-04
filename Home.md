@@ -1,6 +1,6 @@
 - [Backlog & planning](https://trello.com/b/qtiB9ZBo/proef-proeve-team-5)
 - [Pipeline](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Pipeline)
-- [Moodboard](Link naar de moodboard in miro)
+- [Moodboard](https://miro.com/welcomeonboard/VlpFNVVZclRCNWN3MDZ4K3NYUVJXbWljRTlwdEhSNWlzTzNQK3J5NHVMSHprR3Bsb1lLamNtbUc1bkRNdm1PT3BMWXR6S3hEYWwyL1YyS0pZYVQxSWp6clV2Sm1CcmVMb3dmcWlxU2FoYlFtWVl6Uld1MFBsRW1lNnZXK3hvd1J0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=641931638938)
 - [Styleguide](Link naar de styleguide page)
 - [Scrum conventions](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Scrum-conventions)
   - [Stand-Ups & Stand-Downs documentation](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Stand%E2%80%90ups-&-Stand%E2%80%90downs-doumentation)
