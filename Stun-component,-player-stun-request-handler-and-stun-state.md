@@ -83,4 +83,4 @@ This handles all the logic of the stun state. It will have a countdown timer tha
 | Variable name | Explanation |
 |------ |------|
 | stunDuration | The duration the player will be in the stun state |
-| _stunCountdownTimer | The countdown timer | 
+| _stunCountdownTimer | The timer we use to countdown the stun duration | 
