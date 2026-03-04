@@ -7,7 +7,7 @@
 
 ### IDE
 - Visual studio code
-- Jetbrain raider
+- Jetbrain rider
 
 ### 3D software
 - Blender
