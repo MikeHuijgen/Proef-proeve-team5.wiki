@@ -14,7 +14,7 @@
 - Zbrush
 
 ### Textures
-- Substaince painter
+- Substance painter
 - Photoshop 
 
 ### Workflow
