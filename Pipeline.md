@@ -14,4 +14,14 @@
 - Zbrush
 
 ### Textures
-- 
+- Substaince painter
+- Photoshop 
+
+### Workflow
+- Concepting
+- modeling
+- texturing
+- implementing
+- world designing
+- testing
+- polishing
