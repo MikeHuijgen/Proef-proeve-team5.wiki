@@ -1,5 +1,3 @@
-# State machine, base state & state intent data
-
 ## General
 
 To separte the player logic we use a design pattern named the [state machine pattern](https://en.wikipedia.org/wiki/Finite-state_machine). We have multiple states not limited to the move state, jump state or stun state. The state machine is the brain and swaps the states. The state machine gets an state intent and use this to get the state he needs to swap to. A state has logic for that state, so for example the move state has logic to move the player around the planets.  
