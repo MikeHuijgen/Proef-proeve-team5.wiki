@@ -237,12 +237,13 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   |  |
-| Jonas   |  |
-| Gerben   |  |
-| Keith   |  |
-| Lin   |  |
-| Nica   |   |
-| Raphael   |  |
-| Joshua   |  |
+| Mike   | Fixed some merge conflict. Fixed a design fault in the stun state. Helped Gerben with teh platform. |
+| Jonas   | Finsihed the jump buffer and intergrated it into the state machine. |
+| Gerben   | Worked on the first obstacles two are done. |
+| Keith   | Worked on the camera and launch feedback |
+| Lin   | Fixed the player animations. Player is now in Unity |
+| Nica   | Worked on the level design. Worked on the styleguide on the wiki |
+| Raphael   | Worked on the level design. Worked on the styleguide on the wiki |
+| Joshua   | Worked on the level design. Worked on the styleguide on the wiki |
+| For everyone | We all worked on the functional design |
 </details>
