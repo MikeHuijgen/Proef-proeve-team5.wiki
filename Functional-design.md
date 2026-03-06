@@ -6,6 +6,7 @@ The objective of the player is to go from planet to planet. This can be done wit
 
 The player need to be carefull as you have limited oxygen. The player can see how much oxygen they have left on the backside of the player character. The player can refill their oxygen by the oxygen station that are shattered across each planets.
 
+***
 
 ## mechanics
 
