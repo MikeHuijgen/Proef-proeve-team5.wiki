@@ -18,7 +18,13 @@
 
 <img width="925" height="681" alt="image" src="https://github.com/user-attachments/assets/3ef6a1e9-7625-435b-8476-8df5d85f7896" />
 
+# UI
 
+### For the UI we chose to make it in the style of a high tech futuristic screen. For the colors we chose black, blue and light blue so it would a strong contrast with the background/game. It has to be identifieable to the player what the functions of the buttons are at first glance. 
+
+# VFX
+
+### For the VFX we chose a stylized style, for the colors we used lighter colors so it would have a clear contrast with the dark background. 
 
 
 
