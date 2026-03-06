@@ -21,11 +21,17 @@ The player can jump when pressing the jump button it has a set jump height of 3 
 #### Dashing
 The player also has a dash ability when the dash button is pressed it moves the player forward in the direction they are currently moving by 4 units. A dash can only be performed when the player is grounded.
 
+***
+
 ### Player stun
 
 The player can be stunned by the shock platform. The player is stunned for 3 seconds and can't move anymore. When the stun ended a cooldown timer start counting. Between this time the player is immune to be stunned again. The stun is visualized by letting the player have some stars above their head and having them play an animation.    
 
+*** 
+
 ### Shock platform
+
+***
 
 ### Camera
 
@@ -33,7 +39,7 @@ The player can move camera with touchscreen. the directions the player can move 
 
   
 
-
+***
 
 ## world design
 The game is located in space. On the background yo ucan see stars, other planets and the sun.
