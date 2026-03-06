@@ -17,7 +17,7 @@ You can control the player with a set of inputs, these are an on screen joystick
 The basic movement around the planet is controlled with the joystick inputs. The player bases its direction on where the joysyick is pointing in relation to the camera. An integral part of the player movement is that it can fully move around planets, the gravity should always point to the center of the planet and the player bases its forward direction on the planet curve.
 
 #### Jumping
-The player can jump when pressing the jump button it has a set jump height of 3 units. You have a gravity force of -10 which pulls you down when you are in the air.
+The player can jump when pressing the jump button it has a set jump height of 3 units. You have a gravity force of -10 which pulls you down when you are in the air. 
 
 #### Dashing
 The player also has a dash ability when the dash button is pressed it moves the player forward in the direction they are currently moving by 4 units. A dash can only be performed when the player is grounded.
@@ -30,7 +30,13 @@ The player can be stunned by the shock platform. The player is stunned for `3 se
 
 *** 
 
+## Obstacles
+
+### Sinking ice platform
+
 ### Shock platform
+
+### 
 
 ***
 
