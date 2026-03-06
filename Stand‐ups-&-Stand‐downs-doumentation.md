@@ -219,3 +219,30 @@
 | Raphael   | Worked on documention for his art. Asked feedback from teachers about documentation. |
 | Joshua   | Textured on assets and imported them inside Unity. |
 </details>
+
+<details>
+  <summary>06/03/2026</summary>
+
+| Name       | Stand-up Documentation |
+| ---------- | ---------- |
+| Mike   | Going to help keith with the camera system and going to look what will be needed for the project. |
+| Jonas   | Finishing the movement intergration into the statemachine. |
+| Gerben   | Continue with the enironment obstacles |
+| Keith   | Finishing the camera system with touch screen |
+| Lin   | Trying to import the character correctly inside Unity with all animations |
+| Nica   | Starting with the level design |
+| Raphael   | Helping with Nica with level design |
+| Joshua   | Helping with level design and fixing some models he was working on last time |
+| Everyone | We going to sit down with the team to make the functional design |
+
+| Name       | Stand-down Documentation |
+| ---------- | ---------- |
+| Mike   |  |
+| Jonas   |  |
+| Gerben   |  |
+| Keith   |  |
+| Lin   |  |
+| Nica   |   |
+| Raphael   |  |
+| Joshua   |  |
+</details>
