@@ -10,6 +10,6 @@
 - [Version control](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Version-control)
   - [Github desktop](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Github-desktop)
 - [Functional design](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Functional-design)
-- [Technical design](Link hier)
+- [Technical design](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Technical-design)
 - [Code conventions](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Code-conventions)
 - [Code documentation](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Code-documentation)
