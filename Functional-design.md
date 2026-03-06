@@ -11,7 +11,7 @@ The player need to be carefull as you have limited oxygen. The player can see ho
 ## mechanics
 
 ### player movement
-You can control the player with a set of inputs, these are; an on screen joystick, a jump button and a dash button.
+You can control the player with a set of inputs, these are an on screen joystick, a jump button and a dash button.
 
 #### Basic movement
 The basic movement around the planet is controlled with the joystick inputs. The player bases its direction on where the joysyick is pointing in relation to the camera. An integral part of the player movement is that it can fully move around planets, the gravity should always point to the center of the planet and the player bases its forward direction on the planet curve.
@@ -26,7 +26,7 @@ The player also has a dash ability when the dash button is pressed it moves the 
 
 ### Player stun
 
-The player can be stunned by the shock platform. The player is stunned for `3 seconds` and can't move anymore. When the stun ended a cooldown timer start counting. Between this time the player is immune to be stunned again. The stun is visualized by letting the player have some stars above their head and having them play an animation.    
+The player can be stunned by the shock platform. The player is stunned for `3 seconds` and can't move anymore. When the stun ended a cooldown timer start counting. Between this time the player is immune to be stunned again. The stun is visualized by letting the player have some stars above their head and having the player play an stun animation.    
 
 *** 
 
