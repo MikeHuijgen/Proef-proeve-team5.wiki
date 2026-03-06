@@ -23,7 +23,7 @@ The player also has a dash ability when the dash button is pressed it moves the 
 
 ### Player stun
 
-The player can be stunned by the shock platform. The player is stunned for 3 seconds. When the stun ended a cooldown timer start counting. Between this time the player is immune to be stunned again. The stun is visualized by letting the player have some stars above their head and having them play an animation.    
+The player can be stunned by the shock platform. The player is stunned for 3 seconds and can't move anymore. When the stun ended a cooldown timer start counting. Between this time the player is immune to be stunned again. The stun is visualized by letting the player have some stars above their head and having them play an animation.    
 
 ### Shock platform
 
