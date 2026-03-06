@@ -1,9 +1,44 @@
 # General idea of the game
-Hier komt het idea van de game en dan echt het basic plan. 
-(Dus wat de game is? wat het doel is van de game? Hoe de speler van a naar b moet gaan? Hoe hij dit moet doen? Wat houd hem tegen?)
+
+Space crash is a 3D platformer mobile game. You as the player start at a planet where you crash with your space ship. You can move the player around the surface of planet with a joystick on your screen. You also have a jump button on your screen, which you can use in the levels to jump over obstacles and move from platform to platform. The player has a dash button on the screen that can only be utilizes when the player is grounded. 
+
+The objective of the player is to go from planet to planet. This can be done with an escape pod that is located at the end of each planet level until the third planet. After this planet you go to the space station. When the player walk intro the escape pod it will shoot the pod towards the next planet. Across each planet there will be checkpoints that the player can use when they fail to dodge the obstacles. Each planet has one checkpoint/oxygen station.
+
+The player need to be carefull as you have limited oxygen. The player can see how much oxygen they have left on the backside of the player character. The player can refill their oxygen by the oxygen station that are shattered across each planets.
+
 
 ## mechanics
-Hier komt de uitleg oiver de mechanics. Dus dat de player loopt en kan springen met die en die knoppen. of hoe de launch system werken dus hoe de player er mee interact met welke knop en wat het idee is dus hoe hij van planet a naar planet b gaat.
+
+### player movement
+You can control the player with a set of inputs, these are; an on screen joystick, a jump button and a dash button.
+
+#### Basic movement
+The basic movement around the planet is controlled with the joystick inputs. The player bases its direction on where the joysyick is pointing in relation to the camera. An integral part of the player movement is that it can fully move around planets, the gravity should always point to the center of the planet and the player bases its forward direction on the planet curve.
+
+#### Jumping
+The player can jump when pressing the jump button it has a set jump height of 3 units. You have a gravity force of -10 which pulls you down when you are in the air.
+
+#### Dashing
+The player also has a dash ability when the dash button is pressed it moves the player forward in the direction they are currently moving by 4 units. A dash can only be performed when the player is grounded.
+
+### Player stun
+
+The player can be stunned by the shock platform. The player is stunned for 3 seconds. When the stun ended a cooldown timer start counting. Between this time the player is immune to be stunned again. The stun is visualized by letting the player have some stars above their head and having them play an animation.    
+
+### Shock platform
+
+### Camera
+
+The player can move camera with touchscreen. the directions the player can move are horizontal and vertical in rotation around the player. how this work is trough the the UI (User Interface). this work with the player trough touching the screen with their finger.  
+
+  
+
+
 
 ## world design
-Wat voor planeten hebben we en wat ze inhouden en wat de player hier op moet doen of wat er op zit.
+The game is located in space. On the background yo ucan see stars, other planets and the sun.
+
+The three planets that the player travel through and from are as followed:
+- (starter planet) This will be a water/ice planet with broken space ship parts. THe two ostacles you will find on this planet are the shock platform and sinking ice platform. The player jumps from platform to platform. At the middle of the planet there is a checkpoint/oxygen station. At the end of the planet a escape pod is located. 
+- (Second planet) This planet has a saturn like astroid belt. The astroid's move slightly up and down. The player needs to jump across the astroid's to reach the end of the planet. The player has also to dodge the shocking platform just like the starter planet.
+- (Third and finale platform) This planet is broken and has a black hole in the middle of the planet. Because of the black hole the gravity is around 2x as strong then the other planets. The player has to jump on chuncks of the broken planets. Between the broken chuncks the sinking platforms and the shock platforms return. Some platforms/astroid's will be pulled towards the black hole.   
