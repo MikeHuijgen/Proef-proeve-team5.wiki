@@ -1,5 +1,13 @@
-A
-<img width="360" height="372" alt="image" src="https://github.com/user-attachments/assets/b9c84210-96f4-45f2-90eb-c0390ab7405d" />
+# Color Palette 
+<img width="254" height="443" alt="image" src="https://github.com/user-attachments/assets/4336b6dd-e4cc-4f57-8152-9a485aff4b6d" />
+
+# environment style 
+<img width="837" height="965" alt="image" src="https://github.com/user-attachments/assets/792a0cdf-02af-4137-9dd5-fb6ca78dbe6d" />
+
+# Character style
+<img width="925" height="681" alt="image" src="https://github.com/user-attachments/assets/3ef6a1e9-7625-435b-8476-8df5d85f7896" />
+
+
 
 
 
