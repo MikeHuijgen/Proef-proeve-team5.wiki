@@ -28,7 +28,7 @@ The player also has a dash ability when the dash button is pressed it moves the 
 The stun is designed to let the player know when they do something wrong.  
 
 #### How does the player trigger the stun
-The stun will be triggered when the player walks in range of the shock platform. When the player triggers the stun duration will be `3 seconds`.
+The stun will be triggered when the player walks in range of the shock platform. When the player triggers the stun the player will be stunned for `3 seconds`.
 
 #### Effect of the stun
 When the player is stunned the player will see the following effects:
@@ -37,11 +37,11 @@ When the player is stunned the player will see the following effects:
 - Above the players head there will be a collection of star to make the stun even more visualized
 
 #### What happens after the stun
-Whenever the stun duration is completed the nexts effects will happen:
+Whenever the stun duration is completed the following effects will happen:
 - The player gets full control again over the player character
 - The player will be immune for `2 seconds` after the stun has ended, so they won't get hard stunned
 - The stun animation is stopped and goes to the default animation
-- The stars above the head of the player will disapear
+- The stars above the head of the player will disappear
 
 *** 
 
