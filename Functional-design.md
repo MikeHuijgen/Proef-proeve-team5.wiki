@@ -9,8 +9,8 @@ The player need to be carefull as you have limited oxygen. The player can see ho
 ***
 
 ## Multi touch input
-Because we make a phone game we decided to go for a multi touch UI. 
-This means:
+Because we make a phone game were we can move the camera and move the player at the same time we decided to use multi touch input that unity provides. 
+This mean you can do the following but not limited input combinations:
 - You can use the movement stick to move the character and rotate the camera by using the rest of the screen
 - Move your player and use the jump button
 - Move your player and use the dash button 
