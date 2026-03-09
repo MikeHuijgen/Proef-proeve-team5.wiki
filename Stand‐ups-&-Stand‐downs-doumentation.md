@@ -254,7 +254,7 @@
 
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
-| Mike   |  |
+| Mike   | Going to work on the camera. Going to make some changes in the functional design. Going to look at the wiki what still need to be done.|
 | Jonas   | Going to work on the pull request for the movement and the state machine. Going to work on the dash mechanic |
 | Gerben   | Looking what the bug is with the moveming platform and trying to fix it. Checkpoint documentation. |
 | Keith   | Finishing the launch system. Going to begin to work on the documentation|
