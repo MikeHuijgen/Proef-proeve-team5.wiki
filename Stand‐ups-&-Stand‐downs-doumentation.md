@@ -265,13 +265,13 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   |  |
+| Mike   | Rewriten the camera system and made it work with multi touch. Made some functional design for the camera. Helped Keith with the lauch system |
 | Jonas   |  |
-| Gerben   | Worked on the first obstacles two are done. |
-| Keith   | Worked on the camera and launch feedback |
-| Lin   | Fixed the player animations. Player is now in Unity |
-| Nica   | Worked on the level design. Worked on the styleguide on the wiki |
-| Raphael   | Worked on the level design. Worked on the styleguide on the wiki |
-| Joshua   | Worked on the level design. Worked on the styleguide on the wiki |
-| For everyone | We all worked on the functional design |
+| Gerben   |  |
+| Keith   |  |
+| Lin   |  |
+| Nica   |  |
+| Raphael   |  |
+| Joshua   |  |
+| For everyone |  |
 </details>
