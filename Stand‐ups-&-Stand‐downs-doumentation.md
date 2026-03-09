@@ -248,26 +248,25 @@
 | For everyone | We all worked on the functional design |
 </details>
 
-## Week 4
+### Week 4
 <details>
   <summary>06/03/2026</summary>
 
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
-| Mike   | Going to help keith with the camera system and going to look what will be needed for the project. |
-| Jonas   | Finishing the movement intergration into the statemachine. |
-| Gerben   | Continue with the enironment obstacles |
-| Keith   | Finishing the camera system with touch screen |
-| Lin   | Trying to import the character correctly inside Unity with all animations |
-| Nica   | Starting with the level design |
-| Raphael   | Helping with Nica with level design |
-| Joshua   | Helping with level design and fixing some models he was working on last time |
-| Everyone | We going to sit down with the team to make the functional design |
+| Mike   |  |
+| Jonas   | Going to work on the pull request for the movement and the state machine. Going to work on the dash mechanic |
+| Gerben   | Looking what the bug is with the moveming platform and trying to fix it. Checkpoint documentation. |
+| Keith   | Finishing the launch system. Going to begin to work on the documentation|
+| Lin   | Helping Raphael  with level design |
+| Nica   | Level design and working on the playtest |
+| Raphael   | Level design helping nica with playtest |
+| Joshua   | Going to explode the world. Going to work on own document for teams. Going to help with level design |
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   | Fixed some merge conflict. Fixed a design fault in the stun state. Helped Gerben with teh platform. |
-| Jonas   | Finsihed the jump buffer and intergrated it into the state machine. |
+| Mike   |  |
+| Jonas   |  |
 | Gerben   | Worked on the first obstacles two are done. |
 | Keith   | Worked on the camera and launch feedback |
 | Lin   | Fixed the player animations. Player is now in Unity |
