@@ -256,22 +256,21 @@
 | ---------- | ---------- |
 | Mike   | Going to work on the camera. Going to make some changes in the functional design. Going to look at the wiki what still need to be done.|
 | Jonas   | Going to work on the pull request for the movement and the state machine. Going to work on the dash mechanic |
-| Gerben   | Looking what the bug is with the moveming platform and trying to fix it. Checkpoint documentation. |
+| Gerben   | Looking what the bug is with the moving platform and trying to fix it. Checkpoint documentation. |
 | Keith   | Finishing the launch system. Going to begin to work on the documentation|
 | Lin   | Helping Raphael  with level design |
 | Nica   | Level design and working on the playtest |
-| Raphael   | Level design helping nica with playtest |
+| Raphael   | Level design helping Nica with playtest |
 | Joshua   | Going to explode the world. Going to work on own document for teams. Going to help with level design |
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
 | Mike   | Rewriten the camera system and made it work with multi touch. Made some functional design for the camera. Helped Keith with the lauch system |
-| Jonas   |  |
-| Gerben   |  |
-| Keith   |  |
-| Lin   |  |
-| Nica   |  |
-| Raphael   |  |
-| Joshua   |  |
-| For everyone |  |
+| Jonas   | Worked on the animations. Almost working. Finished and merged the state machine movement into develop. |
+| Gerben   | Found the bug going to look for a solution. Found that the checkpoint prefab is broken. |
+| Keith   | Worked on the aluch together with Mike.  |
+| Lin   | Worked with Raphael on the level design and renamed some files acording to the naming conventions. |
+| Nica   | Worked on the power point for this sprint review. |
+| Raphael   | Level design and renamed the checkpoint maybe thats why it's now broken. |
+| Joshua   | Made the logo for the game. Tested a level together with Gerben. Wrote some ducumentation for teams. |
 </details>
