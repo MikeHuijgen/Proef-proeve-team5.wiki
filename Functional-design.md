@@ -8,6 +8,15 @@ The player need to be carefull as you have limited oxygen. The player can see ho
 
 ***
 
+## Multi touch input
+Because we make a phone game we decided to go for a multi touch UI. 
+This means:
+- You can use the movement stick to move the character and rotate the camera by using the rest of the screen
+- Move your player and use the jump button
+- Move your player and use the dash button 
+
+***
+
 ## mechanics
 
 ### player movement
@@ -56,8 +65,10 @@ Whenever the stun duration is completed the following effects will happen:
 ***
 
 ### Camera
+The player can move the camera from everywhere on the screen. The only exception is when the player touch UI. When this happens the touch is ignored.
 
-The player can move camera with touchscreen. the directions the player can move are horizontal and vertical in rotation around the player. how this work is trough the the UI (User Interface). this work with the player trough touching the screen with their finger.  
+### How to rotate the camera
+The player can swipe up, down, left, righ. When the player drag over the screen the camera will rotate with the given direction. For example: Player moves right the camera rotates towards the right.
 
   
 
