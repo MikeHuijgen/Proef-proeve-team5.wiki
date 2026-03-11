@@ -24,12 +24,18 @@ SavesTheFingerIndex[Saves the finger index as an id]
 LooksIfFingerIsTouchingUI[Look if the finger is touching UI]
 IfFingerIsTouchingUI[Is touching UI]
 IfFingerNotTouchingUI[Is not touching UI]
-SaveFingerIdInList[Saves the finger index in the UI finger id's list]
+SaveFingerIdInList[Add the finger index in the UI finger id's list]
 SaveFingerAsTheCameraFinger[Saves the finger index as the camera finger id]
 FireOfOnFingerDownEvent[Fire the OnCameraFingerTouchDown event]
 
 OnFingerUpMethod[OnFingerUp method]
-SavesTheFingerIndex[Saves the finger index as an id]
+SavesTheFingerIndexUp[Saves the finger index as an id]
+ChecksIfTheFingerIsTheCameraFinger[Check if the finger id is the same as the camera finger id]
+IsNotCameraFinger[If finger is not the camera finger]
+RemoveFingerOutOfList[Remove the finger id from the UI finger list]
+IsCameraFinger[If finger is camera finger]
+ResetCameraFinger[Reset the camera finger variable]
+
 
 OnFingerDownMethod-->SavesTheFingerIndex
 SavesTheFingerIndex-->LooksIfFingerIsTouchingUI
@@ -39,7 +45,13 @@ LooksIfFingerIsTouchingUI-->IfFingerNotTouchingUI
 IfFingerNotTouchingUI-->SaveFingerAsTheCameraFinger
 SaveFingerAsTheCameraFinger-->FireOfOnFingerDownEvent
 
-OnFingerUpMethod-->SavesTheFingerIndex
+OnFingerUpMethod-->SavesTheFingerIndexUp
+SavesTheFingerIndexUp-->ChecksIfTheFingerIsTheCameraFinger
+ChecksIfTheFingerIsTheCameraFinger-->IsNotCameraFinger
+IsNotCameraFinger-->RemoveFingerOutOfList
+ChecksIfTheFingerIsTheCameraFinger-->IsCameraFinger
+IsCameraFinger-->ResetCameraFinger
+ResetCameraFinger-->
 
 ```
 
