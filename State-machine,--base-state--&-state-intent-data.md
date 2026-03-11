@@ -6,7 +6,7 @@ To separte the player logic we use a design pattern named the [state machine pat
 
 The state machine is a component on the player. The state machine purpose is to handle switching states, making states update and swap to the default state if a state is completed. The state machine listen to an event that is on the input handler. With the `intentData` the state machine looks what state is linked to the given intent. After it gets the state it checks conditions to make sure the state machine can assign the new state to the current state. When everything is correct the state machine let the current state know it needs to exit, then it swaps assigned the new state to the current state and calls the enter method on the now new current state.
 
-#### `StateMachine.cs code explanation`
+#### `[StateMachine.cs](test) code explanation`
 | Variable name | Explanation |
 |------ |------|
 | OnNewActiveState ( Action ) | The event that is called when state machine switch states. It also gived the state name as an argument. |
