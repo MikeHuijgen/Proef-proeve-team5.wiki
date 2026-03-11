@@ -26,35 +26,8 @@ This is the base class from where all the timers will inherit. It's a abstract c
 | StartTimer() | This method will set the `is_timer_active ` to true to activate the timer. |
 | StopTimer() | It will set `is_timer_active ` to false and calls the `ResetTimer()` method. |
 
-#### Code snippet
-
-```c#
-public abstract class Timer 
-{
-    protected float timer_duration;
-    protected float current_time;
-    protected bool is_timer_done;
-    protected bool is_timer_paused;
-
-    protected bool is_timer_active;
-
-    public void StartTimer() => is_timer_active = true;
-
-    public void StopTimer()
-    {
-        is_timer_active = false;
-        ResetTimer();
-    }
-
-    public virtual void ResetTimer() => is_timer_done = false;
-    public void UnPauseTimer() => is_timer_paused = false;
-    public void PauseTimer() => is_timer_paused = true;
-    public abstract void Tick(float deltaTime);
-    public bool IsTimerDone => is_timer_done;
-    public float GetCurrentTime => current_time;
-    public bool IsTimerActive => is_timer_active;
-}
-```
+#### Script link
+- [Timer](https://github.com/MikeHuijgen/Proef-proeve-team5/blob/develop/Proef-proeve/Assets/Scripts/Tools/Timer/BaseTimer.cs)
 
 ***
 
@@ -67,33 +40,8 @@ This timer is used for countdowns. You can give a float as a parameter that will
 | CountdownTimer(float timeDuration) | This is the constructor. When you create a new instance of the timer you call this. |
 | Tick(float deltaTime) | It overrides the Tick method from the Timer class to use it's own logic. |
 
-#### Code snippet
-
-```c#
-public class CountdownTimer : BaseTimer
-{
-    public CountdownTimer(float timeDuration)
-    {
-        timer_duration = timeDuration;
-        ResetTimer();
-    }
-
-    public override void ResetTimer()
-    {
-        base.ResetTimer();
-        current_time = timer_duration;
-    }
-
-    public override void Tick(float deltaTime)
-    {
-        if (is_timer_done || is_timer_paused || !is_timer_active) return;
-
-        current_time -= deltaTime;
-
-        if (current_time <= 0) is_timer_done = true;
-    }
-}
-```
+#### Script link
+- [CountDownTimer](https://github.com/MikeHuijgen/Proef-proeve-team5/blob/develop/Proef-proeve/Assets/Scripts/Tools/Timer/CountdownTimer.cs)
 
 ***
 
@@ -107,32 +55,6 @@ This timer is used to count for x duration. You can give just like the countdown
 | DurationTimer(float timeDuration) | The constructor with the time duration argument. Saves the duration time and reset the timer. |
 | Tick(float deltaTime) | It overrides the Tick method from the Timer class to use it's own logic. |
 
-#### Code snippet
-
-```c#
-public class DurationTimer : BaseTimer
-{
-    public DurationTimer(){}
-    public DurationTimer(float timeDuration)
-    {
-        timer_duration = timeDuration;
-        ResetTimer();
-    }
-
-    public override void ResetTimer()
-    {
-        base.ResetTimer();
-        current_time = 0;
-    }
-
-    public override void Tick(float deltaTime)
-    {
-        if (is_timer_done || is_timer_paused || !is_timer_active) return;
-
-        current_time += deltaTime;
-
-        if (timer_duration == 0 &&current_time > timer_duration) is_timer_done = true;
-    }
-}
-```
+#### Script link
+- [DurationTimer](https://github.com/MikeHuijgen/Proef-proeve-team5/blob/develop/Proef-proeve/Assets/Scripts/Tools/Timer/DurationTimer.cs)
 
