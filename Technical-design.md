@@ -19,29 +19,18 @@ We also use the `OnFingerUp method`. We use the same logic of the OnFingerUp. We
 
 The cam look now ask the method `GetCameraValue` what the `vector2 delta` is of the camera finger. Because we saved the id we can now look through all the active touches and see if one is the same value as the camera id. If we have the right finger we can `return the delta`. This means the camera always have the right value to rotate the camera.
 
-#### system flowchart
+#### On finger down 
 ```mermaid
 graph LR
 OnFingerDownMethod[OnFingerDown method] 
 SavesTheFingerIndex[Saves the finger index as an id]
 LooksIfFingerIsTouchingUI[Look if the finger is touching UI]
-IfFingerIsTouchingUI[Is touching UI]
-IfFingerNotTouchingUI[Is not touching UI]
+IfFingerIsTouchingUI{Is touching UI}
+IfFingerNotTouchingUI{Is not touching UI}
 SaveFingerIdInList[Add the finger index in the UI finger id's list]
 SaveFingerAsTheCameraFinger[Saves the finger index as the camera finger id]
 FireOfOnFingerDownEvent[Fire the OnCameraFingerTouchDown event]
 CamLookSetBoolTrue[Cam look listen and enable camera logic]
-
-OnFingerUpMethod[OnFingerUp method]
-SavesTheFingerIndexUp[Saves the finger index as an id]
-ChecksIfTheFingerIsTheCameraFinger[Check if the finger id is the same as the camera finger id]
-IsNotCameraFinger[If finger is not the camera finger]
-RemoveFingerOutOfList[Remove the finger id from the UI finger list]
-IsCameraFinger[If finger is camera finger]
-ResetCameraFinger[Reset the camera finger variable]
-FireOnFingerUpEvent[Fire the OnCameraFingerTouchUp event]
-CamLookSetBoolfalse[Cam look listen and disable camera logic]
-
 
 OnFingerDownMethod-->SavesTheFingerIndex
 SavesTheFingerIndex-->LooksIfFingerIsTouchingUI
@@ -52,6 +41,20 @@ IfFingerNotTouchingUI-->SaveFingerAsTheCameraFinger
 SaveFingerAsTheCameraFinger-->FireOfOnFingerDownEvent
 FireOfOnFingerDownEvent-->CamLookSetBoolTrue
 
+```
+### On finger up
+```mermaid
+graph LR
+OnFingerUpMethod[OnFingerUp method]
+SavesTheFingerIndexUp[Saves the finger index as an id]
+ChecksIfTheFingerIsTheCameraFinger[Check if the finger id is the same as the camera finger id]
+IsNotCameraFinger{If finger is not the camera finger}
+RemoveFingerOutOfList[Remove the finger id from the UI finger list]
+IsCameraFinger{If finger is camera finger}
+ResetCameraFinger[Reset the camera finger variable]
+FireOnFingerUpEvent[Fire the OnCameraFingerTouchUp event]
+CamLookSetBoolfalse[Cam look listen and disable camera logic]
+
 OnFingerUpMethod-->SavesTheFingerIndexUp
 SavesTheFingerIndexUp-->ChecksIfTheFingerIsTheCameraFinger
 ChecksIfTheFingerIsTheCameraFinger-->IsNotCameraFinger
@@ -60,6 +63,34 @@ ChecksIfTheFingerIsTheCameraFinger-->IsCameraFinger
 IsCameraFinger-->ResetCameraFinger
 ResetCameraFinger-->FireOnFingerUpEvent
 FireOnFingerUpEvent-->CamLookSetBoolfalse
+```
+### Get camera value
+```mermaid
+graph LR
+GetCameraValue[GetCameraValue method]
+CheckIfCameraFingerIdIsNotDefault[It checks if the camera finger id is not default value]
+IfCameraFingerIsDefaultVlaue{If camera finger is the default value}
+IfCameraFingerIsNotDefaultVlaue{If camera finger is not the default value}
+ReturnZero[Return vector2.zero]
+GetTheRightTouch[Go through all active touches and comparing the index with the camera finger id]
+ChecksIfTouchIsNotNull[Checks if the touch is not null]
+IfIsNull{If the touch is null}
+IfIsNotNull{If the touch is not null}
+ReturnsZeroIfNull[Return vector2.zero]
+ReturnsTheFingerDelta[Return the finger vector2 delta]
+
+
+GetCameraValue-->CheckIfCameraFingerIdIsNotDefault
+CheckIfCameraFingerIdIsNotDefault-->IfCameraFingerIsDefaultVlaue
+CheckIfCameraFingerIdIsNotDefault-->IfCameraFingerIsNotDefaultVlaue
+IfCameraFingerIsDefaultVlaue-->ReturnZero
+IfCameraFingerIsNotDefaultVlaue-->GetTheRightTouch
+GetTheRightTouch-->ChecksIfTouchIsNotNull
+ChecksIfTouchIsNotNull-->IfIsNull
+IfIsNull-->ReturnsZeroIfNull
+ChecksIfTouchIsNotNull-->IfIsNotNull
+IfIsNotNull-->ReturnsTheFingerDelta
+
 
 ```
 
