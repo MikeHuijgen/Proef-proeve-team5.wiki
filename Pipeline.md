@@ -72,7 +72,7 @@ Vanaf de styleguide maakt Nica 2D art. Ze maakt de art in Procreate en Photoshop
 
 Na dat dit is goedgekeurd worden de textures, particles en cutscenes in Unity gestopt met de juiste naming convention. De artsheets worden netjes in Teams gestopt. 
 
-##Shader
+## Shader
 De shader artist: Raphaël
 
 De shaders zijn Blackhole shader en een watershader
