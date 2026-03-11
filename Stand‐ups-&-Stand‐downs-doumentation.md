@@ -291,12 +291,12 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   |  |
-| Jonas   |  |
-| Gerben   |  |
-| Keith   |   |
-| Lin   |  |
-| Nica   |  |
-| Raphael   |  |
-| Joshua   | |
+| Mike   | Created the technical design for the multi touch system/filter. Asked Erwin for feedback very positive on the design documents. Helped Jonas with some animation code and worked on the launch system thats almost done. |
+| Jonas   | Fixed the animations and merged it with develop. Designing the dash. |
+| Gerben   | Created the first level and tested it a bit with our team. |
+| Keith   | Made the main menu worked on the lauch. |
+| Lin   | Worked on the wiki for the artist in the pipeline |
+| Nica   | Worked on the wiki. Wrote the pipeline of the props 2d and 3d. Playtested our game |
+| Raphael   | Worked on the shaders pipeline. Playstest our game. Worked on the readme.|
+| Joshua   | Not at school today |
 </details>
