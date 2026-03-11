@@ -11,7 +11,6 @@
 
 ### 3D software
 - Blender
-- Zbrush
 
 ### Textures
 - Substance painter
