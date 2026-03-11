@@ -17,6 +17,8 @@ To look for the finger that is used to move the camera we can look if the id of 
 
 We also use the `OnFingerUp method`. We use the same logic of the OnFingerUp. We look if the finger id is inside the list if it's not then we fire an event called `OnCameraFingerTouchUp`. The camlook will know it need to stop the camera rotation logic.
 
+The cam look now ask the method `GetCameraValue` what the `vector2 delta` is of the camera finger. Because we saved the id we can now look through all the active touches and see if one is the same value as the camera id. If we have the right finger we can `return the delta`. This means the camera always have the right value to rotate the camera.
+
 #### system flowchart
 ```mermaid
 graph LR
