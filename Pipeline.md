@@ -72,6 +72,13 @@ Vanaf de styleguide maakt Nica 2D art. Ze maakt de art in Procreate en Photoshop
 
 Na dat dit is goedgekeurd worden de textures, particles en cutscenes in Unity gestopt met de juiste naming convention. De artsheets worden netjes in Teams gestopt. 
 
+##Shader
+De shader artist: Raphaël
+
+De shaders zijn Blackhole shader en een watershader
+
+Eerst maak ik een lijst van alle shaders die we nodig hebben. Dan kijken we welke de hoogste prioriteit heeft om in de game te komen. Daarna onderzoek je op het internet of maak je zelf een conpt in Adobe photoshop hoe je wil dat het er ongeveer eruit gaat zien. Dan maak je een lijst van wat aanpasbaar moet zijn  Dan begin je met de shader in de unity shadergraph te gebruiken. Dan begin je met de bouwblokken die erin zitten de shader langzaam op te bouwen. Dan op de juiste plekjes knoppen zetten, waardoor je de shaders kan aanpassen.
+
 ## Pull request agreements
 Everyone is allowed to look at a pull request and approve it. Of course if the pull request is about code one of the developers needs to look at the code and vise versa with art. 
 
