@@ -274,3 +274,29 @@
 | Raphael   | Level design and renamed the checkpoint maybe thats why it's now broken. |
 | Joshua   | Made the logo for the game. Tested a level together with Gerben. Wrote some ducumentation for teams. |
 </details>
+
+<details>
+  <summary>11/03/2026</summary>
+
+| Name       | Stand-up Documentation |
+| ---------- | ---------- |
+| Mike   | Going to work on a technical design for the multi touch. Making some techincal design for the state machine. Going to add the work process of the developers in the pipline |
+| Jonas   | Going to work on the animation manager class. |
+| Gerben   | Creating the level. Help needed from Mike for some bugs. |
+| Keith   | Trying to finsih the launch and starting at the main menu screen |
+| Lin   | Going to work on some document for the pipline |
+| Nica   | Same as Lin |
+| Raphael   | Same as Lin |
+| Joshua   | Not at school today |
+
+| Name       | Stand-down Documentation |
+| ---------- | ---------- |
+| Mike   |  |
+| Jonas   |  |
+| Gerben   |  |
+| Keith   |   |
+| Lin   |  |
+| Nica   |  |
+| Raphael   |  |
+| Joshua   | |
+</details>
