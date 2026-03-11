@@ -17,11 +17,31 @@ To look for the finger that is used to move the camera we can look if the id of 
 
 We also use the `OnFingerUp method`. We use the same logic of the OnFingerUp. We look if the finger id is inside the list if it's not then we fire an event called `OnCameraFingerTouchUp`. The camlook will know it need to stop the camera rotation logic.
 
----
-title: Node with text
----
-flowchart LR
-    id1[This is the text in the box]
+```mermaid
+graph LR
+OnFingerDownMethod[OnFingerDown method] 
+SavesTheFingerIndex[Saves the finger index as an id]
+LooksIfFingerIsTouchingUI[Look if the finger is touching UI]
+IfFingerIsTouchingUI[Is touching UI]
+IfFingerNotTouchingUI[Is not touching UI]
+SaveFingerIdInList[Saves the finger index in the UI finger id's list]
+SaveFingerAsTheCameraFinger[Saves the finger index as the camera finger id]
+FireOfOnFingerDownEvent[Fire the OnCameraFingerTouchDown event]
+
+OnFingerUpMethod[OnFingerUp method]
+SavesTheFingerIndex[Saves the finger index as an id]
+
+OnFingerDownMethod-->SavesTheFingerIndex
+SavesTheFingerIndex-->LooksIfFingerIsTouchingUI
+LooksIfFingerIsTouchingUI-->IfFingerIsTouchingUI
+IfFingerIsTouchingUI-->SaveFingerIdInList
+LooksIfFingerIsTouchingUI-->IfFingerNotTouchingUI
+IfFingerNotTouchingUI-->SaveFingerAsTheCameraFinger
+SaveFingerAsTheCameraFinger-->FireOfOnFingerDownEvent
+
+OnFingerUpMethod-->SavesTheFingerIndex
+
+```
 
 
 ## State machine system
