@@ -27,21 +27,21 @@
 
 ## Art
 
-### Concept art
+## Concept art
 De concept artists: Joshua en Nica zijn verantwoordelijk voor het maken van de concept art van de game. Zowel als assets als environments.
 
 Eerst researchen wij op het internet voor de assets en environments om het zo accuraat mogelijk te krijgen van de realiteit. Wij maken hier een moodboard en styleboard in Miro, daarna gaan we verder met concepten tekenen. Dit word in de programma's Photoshop en Procreate gemaakt. Nadat dit is goedgekeurd door de art lead gaan we naar de volgende stap.
 
 In de styleguide en moodboard staat wat de eisen zijn voor de art. Zowel als 2D en 3D art.
 
-### 3D props
+## 3D props
 De 3D artists: Joshua, Raphael, Nica en Lin zijn verantwoordelijk voor het maken van de props van de planeten/assets in de game.
 
 De concepten die zijn gemaakt door de concept artist worden als referentie gebruikt. Wij gaan in het programma: Blender de 3d models maken en UV unwrappen. Hier blijven we aan de styleguide die is gemaakt zodat de assets zo consistent mogelijk blijven. Eerst maken we een blockout en daarna verfijnen we het later. Voor textures gebruiken we Substance Painter.
 
 Als alles is goedgekeurd door de artlead zetten we alle assets en textures in Unity, alle assets hebben een naming convention zodat het overzichtelijk in Unity staat. De artist moeten van al hun assets een prefab maken zodat alle assets gebruikt kunnen worden in de game. 
 
-### UI art
+## UI art
 De UI artists: Nica en Joshua zijn verantwoordelijk voor het maken van de UI in de game.
 
 Eerst researchen wij op het internet wat voor UI is gebruikt in andere games zodat het duidelijk word wat voor UI we eigelijk nodig hebben. Na dat is besproken kijken we met de hulp van de styleguide wat voor style de UI past bij de game. De speler moet duidelijk en in één ogenblik zien wat de knoppen zijn en wat ze doen door het visueel alleen. Dus het silhouette moet heel strak en sterk zijn.
@@ -52,7 +52,7 @@ Deze versie word in Adobe Illustrator gemaakt, de reden hiervoor is dat de kwali
 
 Wanneer dit is goedgekeurd zetten wij het in Unity met de juiste naming convention zodat de Developers de UI kan implementen.
 
-### 2D art
+## 2D art
 De 2D artist: Nica is verantwoordelijk voor het maken van de 2D in de game.
 
 2D art zijn de cutscenes, de particle effects en de artsheets.
