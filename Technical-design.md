@@ -3,6 +3,27 @@
 - Observer pattern
 - Singleton pattern
 
+## Multi touch system/filter
+
+### The problem we had 
+Before this system we had the problem that if the player used the `stick` to move it also rotated the camera. We wanted that the player only can rotate the camera if they drag on the screen. Of course this felt bad and very unresponsive. We looked for some fixes and ended up at [Enhanched touch support](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.EnhancedTouch.EnhancedTouchSupport.html).
+
+### How do we use the enchanced touch support to make the multi touch system/filter
+By using the method `OnFingerDown` we can detect when someone put their finger on the phone screen. We get the `finger` as an argument. Because we get the finger as an argument we can get the `index`, the index is the fingers place in the list of all fingers that are on the screen at the moment. For example you have two fingers on the screen. The first finger has the index `0` the secnond finger has the index `1`.
+
+In the `OnFingerDown method` we save the index as an `id`. We look if the finger is over some UI element. If this is `true` we save the `id` in a `list`. This list stores all the fingers id's that are on UI. 
+
+To look for the finger that is used to move the camera we can look if the id of the finger is inside the list. If this is `false` we know that we have a finger that is just on the screen and not on some UI. This finger index we save as the `camara finger id`. When the finger is the camera finger we fire off an event where the `camlook.cs` listen to. When the event goes off called `OnCameraFingerTouchDown`. The camlook will know that it's allowed to do the camera rotation logic.
+
+We also use the `OnFingerUp method`. We use the same logic of the OnFingerUp. We look if the finger id is inside the list if it's not then we fire an event called `OnCameraFingerTouchUp`. The camlook will know it need to stop the camera rotation logic.
+
+---
+title: Node with text
+---
+flowchart LR
+    id1[This is the text in the box]
+
+
 ## State machine system
 Because the player has multipble action like moving, jumping, dashing and stunned we decided to use a state machine and states to handle this system. 
 
