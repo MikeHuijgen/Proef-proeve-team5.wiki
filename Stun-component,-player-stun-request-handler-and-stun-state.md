@@ -6,20 +6,8 @@ The player can be stunned by the stun component. It sends a request to the playe
 ## Stun component
 The stun component use a trigger collider to detect collision. It try to get the player strun request handler. This means if the stun component is set on a gameobject that has a trigger collider it will stun the player. 
 
-### `Code snippet`
-
-```c#
-using UnityEngine;
-
-public class StunComponent : MonoBehaviour
-{
-    void OnTriggerEnter(Collider other)
-    {
-        if (!other.TryGetComponent<PlayerStunRequestHandler>(out var playerStunRequestHandler)) return;
-        playerStunRequestHandler.RequestStun();
-    }
-}
-```
+### Script link
+- [Stun component](https://github.com/MikeHuijgen/Proef-proeve-team5/blob/develop/Proef-proeve/Assets/Scripts/Framework/StunComponent/StunComponent.cs)
 
 ***
 
@@ -38,41 +26,8 @@ This class is handling the request from the stun component. Whenever the player 
 |------ |------|
 | RequestStun() | The method that gets called when the `stun component` collides with the player |
 
-### `Code snippet`
-
-```c#
-using System;
-using UnityEngine;
-using UnityEngine.Events;
-
-public class PlayerStunRequestHandler : MonoBehaviour
-{
-    [SerializeField] private float coolDownTime;
-    [SerializeField] private StateIntentData stunIntentReference;
-    private CountdownTimer _countDownTimer;
-    public event Action<StateIntentData> OnStunRequest;
-
-    private void Awake() => _countDownTimer = new CountdownTimer(coolDownTime);
-
-    public void RequestStun()
-    {
-        if(_countDownTimer.IsTimerActive) return;
-        _countDownTimer.StartTimer();
-        OnStunRequest?.Invoke(stunIntentReference);
-    }
-
-    private void Update()
-    {
-        if (!_countDownTimer.IsTimerActive) return;
-
-        _countDownTimer.Tick(Time.deltaTime);
-
-        if(!_countDownTimer.IsTimerDone) return;
-
-        _countDownTimer.StopTimer();
-    }
-}
-```
+### Script link
+- [PlayerStunRequestHandler](https://github.com/MikeHuijgen/Proef-proeve-team5/blob/develop/Proef-proeve/Assets/Scripts/Framework/PlayerStunRequestHandler/PlayerStunRequestHandler.cs)
 
 ***
 
@@ -84,3 +39,6 @@ This handles all the logic of the stun state. It will have a countdown timer tha
 |------ |------|
 | stunDuration | The duration the player will be in the stun state |
 | _stunCountdownTimer | The timer we use to countdown the stun duration | 
+
+### Script link
+- [Stun state](https://github.com/MikeHuijgen/Proef-proeve-team5/blob/develop/Proef-proeve/Assets/Scripts/Framework/States/StunState.cs)
