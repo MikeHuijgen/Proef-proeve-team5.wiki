@@ -25,6 +25,17 @@
 - testing
 - polishing
 
+## Develop
+
+### Functional design
+When we start with an mechanics we first write the following in the [functional design](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Functional-design), what and why we make this mechanic, what happens in the mechanic, what is the player feedback while using the mechanic and what happens after this mechanic. 
+
+### Techincal design
+When we have a basic design of what the mechanic needs to be. Now we will design how the mechanic will work. We write this design inside the [technical design](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Technical-design). 
+
+### Making the mechanic
+If we have the functional design and the technical design we can start making the mechanic. Of course we can still change things inside the designs while we make the mechanic. It's just a good baseline to go from. If the mechanic change we rewrite the part of the design in the functional design, technical design or both.
+
 ## Art
 
 ## Concept art
@@ -61,4 +72,6 @@ Vanaf de styleguide maakt Nica 2D art. Ze maakt de art in Procreate en Photoshop
 
 Na dat dit is goedgekeurd worden de textures, particles en cutscenes in Unity gestopt met de juiste naming convention. De artsheets worden netjes in Teams gestopt. 
 
+## Pull request agreements
+Everyone is allowed to look at a pull request and approve it. Of course if the pull request is about code one of the developers needs to look at the code and vise versa with art. 
 
