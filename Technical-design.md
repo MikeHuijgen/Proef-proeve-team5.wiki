@@ -28,6 +28,7 @@ IfFingerNotTouchingUI[Is not touching UI]
 SaveFingerIdInList[Add the finger index in the UI finger id's list]
 SaveFingerAsTheCameraFinger[Saves the finger index as the camera finger id]
 FireOfOnFingerDownEvent[Fire the OnCameraFingerTouchDown event]
+CamLookSetBoolTrue[Cam look listen and enable camera logic]
 
 OnFingerUpMethod[OnFingerUp method]
 SavesTheFingerIndexUp[Saves the finger index as an id]
@@ -37,6 +38,7 @@ RemoveFingerOutOfList[Remove the finger id from the UI finger list]
 IsCameraFinger[If finger is camera finger]
 ResetCameraFinger[Reset the camera finger variable]
 FireOnFingerUpEvent[Fire the OnCameraFingerTouchUp event]
+CamLookSetBoolfalse[Cam look listen and disable camera logic]
 
 
 OnFingerDownMethod-->SavesTheFingerIndex
@@ -46,6 +48,7 @@ IfFingerIsTouchingUI-->SaveFingerIdInList
 LooksIfFingerIsTouchingUI-->IfFingerNotTouchingUI
 IfFingerNotTouchingUI-->SaveFingerAsTheCameraFinger
 SaveFingerAsTheCameraFinger-->FireOfOnFingerDownEvent
+FireOfOnFingerDownEvent-->CamLookSetBoolTrue
 
 OnFingerUpMethod-->SavesTheFingerIndexUp
 SavesTheFingerIndexUp-->ChecksIfTheFingerIsTheCameraFinger
@@ -54,6 +57,7 @@ IsNotCameraFinger-->RemoveFingerOutOfList
 ChecksIfTheFingerIsTheCameraFinger-->IsCameraFinger
 IsCameraFinger-->ResetCameraFinger
 ResetCameraFinger-->FireOnFingerUpEvent
+FireOnFingerUpEvent-->CamLookSetBoolfalse
 
 ```
 
