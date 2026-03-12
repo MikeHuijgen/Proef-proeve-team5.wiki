@@ -317,12 +317,12 @@
 
 | Name       | Stand-down Documentation |
 | ---------- | ---------- |
-| Mike   |  |
-| Jonas   |  |
-| Gerben   | |
-| Keith   |  |
-| Lin   | |
-| Nica   | |
-| Raphael   | |
-| Joshua   |  |
+| Mike   | Made the shock platform work, helped Gerben with the level and helped with UI |
+| Jonas   | Finished the dash and helped with the stun animation |
+| Gerben   | Level design and collected all the mechanics and put them together |
+| Keith   | Finished the Ui and did english exam |
+| Lin   | Wrote more documentation for the pipeline |
+| Nica   | Helped with the last art and looking if the art was correct |
+| Raphael   | Looked at the water shader and helped with the main level |
+| Joshua   | went home because he felt sick |
 </details>
