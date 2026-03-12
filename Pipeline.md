@@ -79,6 +79,23 @@ De shaders zijn Blackhole shader en een watershader
 
 Eerst maak ik een lijst van alle shaders die we nodig hebben. Dan kijken we welke de hoogste prioriteit heeft om in de game te komen. Daarna onderzoek je op het internet of maak je zelf een conpt in Adobe photoshop hoe je wil dat het er ongeveer eruit gaat zien. Dan maak je een lijst van wat aanpasbaar moet zijn  Dan begin je met de shader in de unity shadergraph te gebruiken. Dan begin je met de bouwblokken die erin zitten de shader langzaam op te bouwen. Dan op de juiste plekjes knoppen zetten, waardoor je de shaders kan aanpassen.
 
+## Character art
+
+The game needs a character model to use as player. Because our game is space themed Lin did research on astronauts and played around with fun proportions to ensure a fun and likable character. After researching Lin will make concept art and with the help of the entire team decide which character would be most fitting
+
+Now that the concept is done it’s time to transform our 2D player into a 3D model ready for animation. In Blender Lin will 3D box model the player to keep it lowpoly and then rig and texture the character again with the use of Blender. When the all is done the character is ready for animation.
+
+## Animation
+
+The game needs animation for the player to be able to move around in a nice and fluid way. This is done by doing research on what kind of character the player is and how they would do certain movements. With this you create animation cycles that are unique to the character and fit the overall theme. 
+
+After research is done Lin will create the animation cycles using Blender by following these steps:
+•	Blocking
+•	Spline
+•	Polish
+
+When the animations are all done, it will be time to export the file to an .fbx and import the file into Unity. After the model is imported, Lin creates a controller that contains all the animations of the asset. To ensure everything stays sorted and easy to find Lin will have to separate the animation controller from the mesh of the model.
+
 ## Pull request agreements
 Everyone is allowed to look at a pull request and approve it. Of course if the pull request is about code one of the developers needs to look at the code and vise versa with art. 
 
