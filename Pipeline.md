@@ -25,6 +25,9 @@
 - testing
 - polishing
 
+## Pull request agreements
+Everyone is allowed to look at a pull request and approve it. Of course if the pull request is about code one of the developers needs to look at the code and vise versa with art. 
+
 ## Develop
 
 ### Functional design
@@ -95,7 +98,4 @@ After research is done Lin will create the animation cycles using Blender by fol
 •	Polish
 
 When the animations are all done, it will be time to export the file to an .fbx and import the file into Unity. After the model is imported, Lin creates a controller that contains all the animations of the asset. To ensure everything stays sorted and easy to find Lin will have to separate the animation controller from the mesh of the model.
-
-## Pull request agreements
-Everyone is allowed to look at a pull request and approve it. Of course if the pull request is about code one of the developers needs to look at the code and vise versa with art. 
 
