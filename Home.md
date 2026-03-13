@@ -13,5 +13,3 @@
 - [Technical design](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Technical-design)
 - [Code conventions](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Code-conventions)
 - [Code documentation](https://github.com/MikeHuijgen/Proef-proeve-team5/wiki/Code-documentation)
-
-a
