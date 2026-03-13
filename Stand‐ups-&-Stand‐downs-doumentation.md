@@ -326,3 +326,13 @@
 | Raphael   | Looked at the water shader and helped with the main level |
 | Joshua   | went home because he felt sick |
 </details>
+
+<details>
+  <summary>12/03/2026</summary>
+
+| Name       | Stand-up Documentation |
+| ---------- | ---------- |
+| Everyone | We build the game and fixed the last problems. We did our sprint review and the spint retrospective |
+| Joshua   | Sick |
+
+</details>
