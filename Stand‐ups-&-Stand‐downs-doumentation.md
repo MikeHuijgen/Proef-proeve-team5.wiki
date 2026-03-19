@@ -336,8 +336,10 @@
 | Joshua   | Sick |
 
 </details>
+
+### Final Exam Week 1
 <details>
-  <summary>12/03/2026</summary>
+  <summary>19/03/2026</summary>
 
 | Name       | Stand-up Documentation |
 | ---------- | ---------- |
